@@ -1,6 +1,6 @@
 {
  "id": "com.mikewright.looneytunes.titlecards",
- "version": "1.11.0",
+ "version": "1.12.0",
  "name": "Mike's Animation Catalogs",
  "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
  "resources": [
@@ -282,6 +282,41 @@
    "type": "movie",
    "id": "sh-universal",
    "name": "Universal"
+  },
+  {
+   "type": "movie",
+   "id": "sh-hammer",
+   "name": "Hammer"
+  },
+  {
+   "type": "movie",
+   "id": "sh-amicus",
+   "name": "Amicus"
+  },
+  {
+   "type": "movie",
+   "id": "sh-prc",
+   "name": "Poverty Row"
+  },
+  {
+   "type": "movie",
+   "id": "sh-toho",
+   "name": "Toho"
+  },
+  {
+   "type": "movie",
+   "id": "sh-shaw",
+   "name": "Shaw Brothers"
+  },
+  {
+   "type": "movie",
+   "id": "sh-columbia",
+   "name": "Columbia"
+  },
+  {
+   "type": "movie",
+   "id": "sh-paramount",
+   "name": "Paramount"
   }
  ],
  "behaviorHints": {
