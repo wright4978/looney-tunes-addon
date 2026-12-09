@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0056552",
+   "type": "movie",
+   "name": "Tales of Terror",
+   "releaseInfo": "1962",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0056552.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0056552/img"
+  },
+  {
+   "id": "tt0057603",
+   "type": "movie",
+   "name": "Black Sabbath",
+   "releaseInfo": "1963",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0057603.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0057603/img"
+  },
+  {
+   "id": "tt0058279",
+   "type": "movie",
+   "name": "Kwaidan",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0058279.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058279/img"
+  },
+  {
+   "id": "tt0059125",
+   "type": "movie",
+   "name": "Dr. Terror's House of Horrors",
+   "releaseInfo": "1965",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0059125.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0059125/img"
+  },
+  {
+   "id": "tt0062384",
+   "type": "movie",
+   "name": "Torture Garden",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0062384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062384/img"
+  },
+  {
+   "id": "tt0063715",
+   "type": "movie",
+   "name": "Spirits of the Dead",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0063715.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0063715/img"
+  }
+ ]
+}

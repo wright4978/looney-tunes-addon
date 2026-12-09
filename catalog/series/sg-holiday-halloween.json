@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0862856",
+   "type": "movie",
+   "name": "Trick 'r Treat",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0862856.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0862856/img"
+  },
+  {
+   "id": "tt4163020",
+   "type": "movie",
+   "name": "Tales of Halloween",
+   "releaseInfo": "2015",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt4163020.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4163020/img"
+  },
+  {
+   "id": "tt1999890",
+   "type": "movie",
+   "name": "Hell Fest",
+   "releaseInfo": "2018",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt1999890.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1999890/img"
+  }
+ ]
+}

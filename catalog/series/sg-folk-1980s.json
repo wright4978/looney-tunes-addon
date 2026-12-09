@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0087050",
+   "type": "movie",
+   "name": "Children of the Corn",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0087050.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087050/img"
+  },
+  {
+   "id": "tt0087075",
+   "type": "movie",
+   "name": "The Company of Wolves",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0087075.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087075/img"
+  },
+  {
+   "id": "tt0095488",
+   "type": "movie",
+   "name": "The Lair of the White Worm",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0095488.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095488/img"
+  }
+ ]
+}

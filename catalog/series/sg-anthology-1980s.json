@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0083767",
+   "type": "movie",
+   "name": "Creepshow",
+   "releaseInfo": "1982",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0083767.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083767/img"
+  },
+  {
+   "id": "tt0086014",
+   "type": "movie",
+   "name": "Nightmares",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0086014.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086014/img"
+  },
+  {
+   "id": "tt0086491",
+   "type": "movie",
+   "name": "Twilight Zone: The Movie",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0086491.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086491/img"
+  },
+  {
+   "id": "tt0088889",
+   "type": "movie",
+   "name": "Cat's Eye",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0088889.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0088889/img"
+  },
+  {
+   "id": "tt0092796",
+   "type": "movie",
+   "name": "Creepshow 2",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0092796.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0092796/img"
+  },
+  {
+   "id": "tt0091671",
+   "type": "movie",
+   "name": "From a Whisper to a Scream",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0091671.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0091671/img"
+  }
+ ]
+}

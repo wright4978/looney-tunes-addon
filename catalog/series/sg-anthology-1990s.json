@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0100740",
+   "type": "movie",
+   "name": "Tales from the Darkside: The Movie",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0100740.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100740/img"
+  },
+  {
+   "id": "tt0106449",
+   "type": "movie",
+   "name": "Body Bags",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0106449.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106449/img"
+  },
+  {
+   "id": "tt0114609",
+   "type": "movie",
+   "name": "Tales from the Hood",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0114609.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0114609/img"
+  }
+ ]
+}

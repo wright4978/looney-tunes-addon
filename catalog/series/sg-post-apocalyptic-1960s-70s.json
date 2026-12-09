@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0058700",
+   "type": "movie",
+   "name": "The Last Man on Earth",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0058700.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058700/img"
+  },
+  {
+   "id": "tt0067525",
+   "type": "movie",
+   "name": "The Omega Man",
+   "releaseInfo": "1971",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0067525.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0067525/img"
+  },
+  {
+   "id": "tt0069895",
+   "type": "movie",
+   "name": "The Crazies",
+   "releaseInfo": "1973",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0069895.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0069895/img"
+  },
+  {
+   "id": "tt0072730",
+   "type": "movie",
+   "name": "A Boy and His Dog",
+   "releaseInfo": "1975",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0072730.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0072730/img"
+  }
+ ]
+}

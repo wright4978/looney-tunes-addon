@@ -1,0 +1,44 @@
+{
+ "metas": [
+  {
+   "id": "tt0050766",
+   "type": "movie",
+   "name": "Night of the Demon",
+   "releaseInfo": "1957",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0050766.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0050766/img"
+  },
+  {
+   "id": "tt0058430",
+   "type": "movie",
+   "name": "Onibaba",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0058430.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058430/img"
+  },
+  {
+   "id": "tt0062453",
+   "type": "movie",
+   "name": "Viy",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0062453.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062453/img"
+  },
+  {
+   "id": "tt0122136",
+   "type": "movie",
+   "name": "Kuroneko",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0122136.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0122136/img"
+  },
+  {
+   "id": "tt0063285",
+   "type": "movie",
+   "name": "Witchfinder General",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0063285.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0063285/img"
+  }
+ ]
+}
