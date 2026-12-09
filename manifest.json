@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.17.1",
+  "version": "1.18.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -942,6 +942,34 @@
       "type": "series",
       "id": "wh-new-french-extremity",
       "name": "New French Extremity",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mike-library",
+      "name": "Mike's Library",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "kj-godzilla-showa",
+            "kj-godzilla-heisei",
+            "kj-godzilla-millennium",
+            "kj-godzilla-reiwa",
+            "kj-godzilla-american-monsterverse",
+            "kj-godzilla-tv",
+            "kj-godzilla-documentaries",
+            "kj-gamera-showa",
+            "kj-gamera-heisei",
+            "kj-gamera-modern",
+            "kj-mothra",
+            "kj-king-kong",
+            "kj-daimajin",
+            "kj-other-kaiju",
+            "kj-ultraman"
+          ]
+        }
+      ],
       "showInHome": false
     }
   ],
