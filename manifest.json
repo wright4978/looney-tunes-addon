@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.19.0",
+  "version": "1.19.1",
   "name": "Mike's Library",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -181,7 +181,9 @@
             "wh-spanish-horror",
             "wh-hong-kong-horror",
             "wh-category-iii",
-            "wh-new-french-extremity"
+            "wh-new-french-extremity",
+            "fh-28-days-later",
+            "fh-a-quiet-place"
           ]
         }
       ],
