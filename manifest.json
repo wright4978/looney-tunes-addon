@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.14.1",
+  "version": "1.15.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -612,6 +612,96 @@
       "type": "series",
       "id": "fh-yokai-monsters",
       "name": "Yokai Monsters",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-showa",
+      "name": "Showa",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-heisei",
+      "name": "Heisei",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-millennium",
+      "name": "Millennium",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-reiwa",
+      "name": "Reiwa",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-american-monsterverse",
+      "name": "American & MonsterVerse",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla-documentaries",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-gamera-showa",
+      "name": "Showa",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-gamera-heisei",
+      "name": "Heisei",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-gamera-modern",
+      "name": "Modern",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-mothra",
+      "name": "Mothra",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-king-kong",
+      "name": "King Kong",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-daimajin",
+      "name": "Daimajin",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-other-kaiju",
+      "name": "Other Kaiju",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-ultraman",
+      "name": "Ultraman",
       "showInHome": false
     }
   ],
