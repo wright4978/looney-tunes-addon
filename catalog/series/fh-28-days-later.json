@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0289043",
+   "type": "movie",
+   "name": "28 Days Later",
+   "releaseInfo": "2002",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0289043.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0289043/img"
+  },
+  {
+   "id": "tt0463854",
+   "type": "movie",
+   "name": "28 Weeks Later",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0463854.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0463854/img"
+  },
+  {
+   "id": "tt10548174",
+   "type": "movie",
+   "name": "28 Years Later",
+   "releaseInfo": "2025",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt10548174.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10548174/img"
+  },
+  {
+   "id": "tt32141377",
+   "type": "movie",
+   "name": "28 Years Later: The Bone Temple",
+   "releaseInfo": "2026",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt32141377.jpg",
+   "background": "https://images.metahub.space/background/medium/tt32141377/img"
+  }
+ ]
+}

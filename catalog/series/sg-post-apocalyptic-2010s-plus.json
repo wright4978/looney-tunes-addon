@@ -17,52 +17,12 @@
    "background": "https://images.metahub.space/background/medium/tt4695012/img"
   },
   {
-   "id": "tt6644200",
-   "type": "movie",
-   "name": "A Quiet Place",
-   "releaseInfo": "2018",
-   "poster": "https://wright4978.github.io/poster-frames/sg/tt6644200.jpg",
-   "background": "https://images.metahub.space/background/medium/tt6644200/img"
-  },
-  {
    "id": "tt2737304",
    "type": "movie",
    "name": "Bird Box",
    "releaseInfo": "2018",
    "poster": "https://wright4978.github.io/poster-frames/sg/tt2737304.jpg",
    "background": "https://images.metahub.space/background/medium/tt2737304/img"
-  },
-  {
-   "id": "tt8332922",
-   "type": "movie",
-   "name": "A Quiet Place Part II",
-   "releaseInfo": "2021",
-   "poster": "https://wright4978.github.io/poster-frames/sg/tt8332922.jpg",
-   "background": "https://images.metahub.space/background/medium/tt8332922/img"
-  },
-  {
-   "id": "tt13433802",
-   "type": "movie",
-   "name": "A Quiet Place: Day One",
-   "releaseInfo": "2024",
-   "poster": "https://wright4978.github.io/poster-frames/sg/tt13433802.jpg",
-   "background": "https://images.metahub.space/background/medium/tt13433802/img"
-  },
-  {
-   "id": "tt10548174",
-   "type": "movie",
-   "name": "28 Years Later",
-   "releaseInfo": "2025",
-   "poster": "https://wright4978.github.io/poster-frames/sg/tt10548174.jpg",
-   "background": "https://images.metahub.space/background/medium/tt10548174/img"
-  },
-  {
-   "id": "tt32141377",
-   "type": "movie",
-   "name": "28 Years Later: The Bone Temple",
-   "releaseInfo": "2026",
-   "poster": "https://wright4978.github.io/poster-frames/sg/tt32141377.jpg",
-   "background": "https://images.metahub.space/background/medium/tt32141377/img"
   }
  ]
 }
