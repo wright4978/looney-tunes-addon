@@ -1,0 +1,380 @@
+{
+ "metas": [
+  {
+   "id": "tt0047034",
+   "type": "movie",
+   "name": "Godzilla",
+   "releaseInfo": "1954",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0047034.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0047034/img"
+  },
+  {
+   "id": "tt0048127",
+   "type": "movie",
+   "name": "Godzilla Raids Again",
+   "releaseInfo": "1955",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0048127.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0048127/img"
+  },
+  {
+   "id": "tt0197521",
+   "type": "movie",
+   "name": "Godzilla, King of the Monsters!",
+   "releaseInfo": "1956",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0197521.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0197521/img"
+  },
+  {
+   "id": "tt0056142",
+   "type": "movie",
+   "name": "King Kong vs. Godzilla",
+   "releaseInfo": "1962",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0056142.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0056142/img"
+  },
+  {
+   "id": "tt0058379",
+   "type": "movie",
+   "name": "Mothra vs. Godzilla",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0058379.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058379/img"
+  },
+  {
+   "id": "tt0058544",
+   "type": "movie",
+   "name": "Ghidorah, the Three-Headed Monster",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0058544.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058544/img"
+  },
+  {
+   "id": "tt0059346",
+   "type": "movie",
+   "name": "Invasion of Astro-Monster",
+   "releaseInfo": "1965",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0059346.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0059346/img"
+  },
+  {
+   "id": "tt0060464",
+   "type": "movie",
+   "name": "Ebirah, Horror of the Deep",
+   "releaseInfo": "1966",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0060464.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0060464/img"
+  },
+  {
+   "id": "tt0061856",
+   "type": "movie",
+   "name": "Son of Godzilla",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0061856.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0061856/img"
+  },
+  {
+   "id": "tt0063172",
+   "type": "movie",
+   "name": "Destroy All Monsters",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0063172.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0063172/img"
+  },
+  {
+   "id": "tt0064373",
+   "type": "movie",
+   "name": "All Monsters Attack",
+   "releaseInfo": "1969",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0064373.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0064373/img"
+  },
+  {
+   "id": "tt0067148",
+   "type": "movie",
+   "name": "Godzilla vs. Hedorah",
+   "releaseInfo": "1971",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0067148.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0067148/img"
+  },
+  {
+   "id": "tt0068371",
+   "type": "movie",
+   "name": "Godzilla vs. Gigan",
+   "releaseInfo": "1972",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0068371.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0068371/img"
+  },
+  {
+   "id": "tt0070122",
+   "type": "movie",
+   "name": "Godzilla vs. Megalon",
+   "releaseInfo": "1973",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0070122.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0070122/img"
+  },
+  {
+   "id": "tt0071565",
+   "type": "movie",
+   "name": "Godzilla vs. Mechagodzilla",
+   "releaseInfo": "1974",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0071565.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0071565/img"
+  },
+  {
+   "id": "tt0073373",
+   "type": "movie",
+   "name": "Terror of Mechagodzilla",
+   "releaseInfo": "1975",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0073373.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0073373/img"
+  },
+  {
+   "id": "tt0177814",
+   "type": "series",
+   "name": "Godzilla",
+   "releaseInfo": "1978",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0177814.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0177814/img"
+  },
+  {
+   "id": "tt9015178",
+   "type": "movie",
+   "name": "The Return of Godzilla",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt9015178.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9015178/img"
+  },
+  {
+   "id": "tt0087344",
+   "type": "movie",
+   "name": "Godzilla 1985",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0087344.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087344/img"
+  },
+  {
+   "id": "tt0097444",
+   "type": "movie",
+   "name": "Godzilla vs. Biollante",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0097444.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097444/img"
+  },
+  {
+   "id": "tt0101962",
+   "type": "movie",
+   "name": "Godzilla vs. King Ghidorah",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0101962.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0101962/img"
+  },
+  {
+   "id": "tt0104352",
+   "type": "movie",
+   "name": "Godzilla vs. Mothra",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0104352.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0104352/img"
+  },
+  {
+   "id": "tt0107027",
+   "type": "movie",
+   "name": "Godzilla vs. Mechagodzilla II",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0107027.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107027/img"
+  },
+  {
+   "id": "tt0109916",
+   "type": "movie",
+   "name": "Godzilla vs. SpaceGodzilla",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0109916.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0109916/img"
+  },
+  {
+   "id": "tt0113187",
+   "type": "movie",
+   "name": "Godzilla vs. Destoroyah",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0113187.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0113187/img"
+  },
+  {
+   "id": "tt3345858",
+   "type": "series",
+   "name": "Godzilla Island",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt3345858.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3345858/img"
+  },
+  {
+   "id": "tt0120685",
+   "type": "movie",
+   "name": "Godzilla",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0120685.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120685/img"
+  },
+  {
+   "id": "tt0177443",
+   "type": "series",
+   "name": "Godzilla: The Series",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0177443.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0177443/img"
+  },
+  {
+   "id": "tt0188640",
+   "type": "movie",
+   "name": "Godzilla 2000",
+   "releaseInfo": "1999",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0188640.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0188640/img"
+  },
+  {
+   "id": "tt0255198",
+   "type": "movie",
+   "name": "Godzilla vs. Megaguirus",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0255198.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0255198/img"
+  },
+  {
+   "id": "tt0279112",
+   "type": "movie",
+   "name": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+   "releaseInfo": "2001",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0279112.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0279112/img"
+  },
+  {
+   "id": "tt0314111",
+   "type": "movie",
+   "name": "Godzilla Against Mechagodzilla",
+   "releaseInfo": "2002",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0314111.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0314111/img"
+  },
+  {
+   "id": "tt0366526",
+   "type": "movie",
+   "name": "Godzilla: Tokyo S.O.S.",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0366526.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0366526/img"
+  },
+  {
+   "id": "tt0399102",
+   "type": "movie",
+   "name": "Godzilla: Final Wars",
+   "releaseInfo": "2004",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0399102.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0399102/img"
+  },
+  {
+   "id": "tt1276943",
+   "type": "movie",
+   "name": "Bringing Godzilla Down to Size",
+   "releaseInfo": "2008",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt1276943.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1276943/img"
+  },
+  {
+   "id": "tt0831387",
+   "type": "movie",
+   "name": "Godzilla",
+   "releaseInfo": "2014",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0831387.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0831387/img"
+  },
+  {
+   "id": "tt4262980",
+   "type": "movie",
+   "name": "Shin Godzilla",
+   "releaseInfo": "2016",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt4262980.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4262980/img"
+  },
+  {
+   "id": "tt5979874",
+   "type": "movie",
+   "name": "Godzilla: Planet of the Monsters",
+   "releaseInfo": "2017",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt5979874.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5979874/img"
+  },
+  {
+   "id": "tt8015080",
+   "type": "movie",
+   "name": "Godzilla: City on the Edge of Battle",
+   "releaseInfo": "2018",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt8015080.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8015080/img"
+  },
+  {
+   "id": "tt8478602",
+   "type": "movie",
+   "name": "Godzilla: The Planet Eater",
+   "releaseInfo": "2018",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt8478602.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8478602/img"
+  },
+  {
+   "id": "tt3741700",
+   "type": "movie",
+   "name": "Godzilla: King of the Monsters",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt3741700.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3741700/img"
+  },
+  {
+   "id": "tt5034838",
+   "type": "movie",
+   "name": "Godzilla vs. Kong",
+   "releaseInfo": "2021",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt5034838.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5034838/img"
+  },
+  {
+   "id": "tt13229934",
+   "type": "series",
+   "name": "Godzilla Singular Point",
+   "releaseInfo": "2021",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt13229934.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13229934/img"
+  },
+  {
+   "id": "tt23289160",
+   "type": "movie",
+   "name": "Godzilla Minus One",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt23289160.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23289160/img"
+  },
+  {
+   "id": "tt17220216",
+   "type": "series",
+   "name": "Monarch: Legacy of Monsters",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt17220216.jpg",
+   "background": "https://images.metahub.space/background/medium/tt17220216/img"
+  },
+  {
+   "id": "tt14539740",
+   "type": "movie",
+   "name": "Godzilla x Kong: The New Empire",
+   "releaseInfo": "2024",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt14539740.jpg",
+   "background": "https://images.metahub.space/background/medium/tt14539740/img"
+  },
+  {
+   "id": "tt34384661",
+   "type": "movie",
+   "name": "Godzilla Minus Zero",
+   "releaseInfo": "2026",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt34384661.jpg",
+   "background": "https://images.metahub.space/background/medium/tt34384661/img"
+  }
+ ]
+}
