@@ -1,0 +1,20 @@
+{
+ "metas": [
+  {
+   "id": "tt0093075",
+   "type": "movie",
+   "name": "The Gate",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0093075.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0093075/img"
+  },
+  {
+   "id": "tt0099636",
+   "type": "movie",
+   "name": "The Gate II: Trespassers",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0099636.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0099636/img"
+  }
+ ]
+}

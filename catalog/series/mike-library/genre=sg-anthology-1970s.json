@@ -1,0 +1,60 @@
+{
+ "metas": [
+  {
+   "id": "tt0065854",
+   "type": "movie",
+   "name": "The House That Dripped Blood",
+   "releaseInfo": "1971",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0065854.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0065854/img"
+  },
+  {
+   "id": "tt0069341",
+   "type": "movie",
+   "name": "Tales from the Crypt",
+   "releaseInfo": "1972",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0069341.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0069341/img"
+  },
+  {
+   "id": "tt0068230",
+   "type": "movie",
+   "name": "Asylum",
+   "releaseInfo": "1972",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0068230.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0068230/img"
+  },
+  {
+   "id": "tt0070868",
+   "type": "movie",
+   "name": "The Vault of Horror",
+   "releaseInfo": "1973",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0070868.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0070868/img"
+  },
+  {
+   "id": "tt0070078",
+   "type": "movie",
+   "name": "From Beyond the Grave",
+   "releaseInfo": "1974",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0070078.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0070078/img"
+  },
+  {
+   "id": "tt0073820",
+   "type": "movie",
+   "name": "Trilogy of Terror",
+   "releaseInfo": "1975",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0073820.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0073820/img"
+  },
+  {
+   "id": "tt0076853",
+   "type": "movie",
+   "name": "The Uncanny",
+   "releaseInfo": "1977",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0076853.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0076853/img"
+  }
+ ]
+}
