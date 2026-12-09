@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -281,282 +281,338 @@
     {
       "type": "movie",
       "id": "sh-universal",
-      "name": "Universal"
+      "name": "Universal",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-hammer",
-      "name": "Hammer"
+      "name": "Hammer",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-amicus",
-      "name": "Amicus"
+      "name": "Amicus",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-prc",
-      "name": "Poverty Row"
+      "name": "Poverty Row",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-toho",
-      "name": "Toho"
+      "name": "Toho",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-shaw",
-      "name": "Shaw Brothers"
+      "name": "Shaw Brothers",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-columbia",
-      "name": "Columbia"
+      "name": "Columbia",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "sh-paramount",
-      "name": "Paramount"
+      "name": "Paramount",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "fm-bergman",
-      "name": "Ingmar Bergman"
+      "name": "Ingmar Bergman",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "fm-welles",
-      "name": "Orson Welles"
+      "name": "Orson Welles",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "fm-edwood",
-      "name": "Ed Wood"
+      "name": "Ed Wood",
+      "showInHome": false
     },
     {
       "type": "movie",
       "id": "fm-pasolini",
-      "name": "Pier Paolo Pasolini"
+      "name": "Pier Paolo Pasolini",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-friday-the-13th",
-      "name": "Friday the 13th"
+      "name": "Friday the 13th",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-a-nightmare-on-elm-street",
-      "name": "A Nightmare on Elm Street"
+      "name": "A Nightmare on Elm Street",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-evil-dead",
-      "name": "Evil Dead"
+      "name": "Evil Dead",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-halloween",
-      "name": "Halloween"
+      "name": "Halloween",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-texas-chain-saw-massacre",
-      "name": "The Texas Chain Saw Massacre"
+      "name": "The Texas Chain Saw Massacre",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-sleepaway-camp",
-      "name": "Sleepaway Camp"
+      "name": "Sleepaway Camp",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-maniac-cop",
-      "name": "Maniac Cop"
+      "name": "Maniac Cop",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-psycho",
-      "name": "Psycho"
+      "name": "Psycho",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-witchboard",
-      "name": "Witchboard"
+      "name": "Witchboard",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-warlock",
-      "name": "Warlock"
+      "name": "Warlock",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-wishmaster",
-      "name": "Wishmaster"
+      "name": "Wishmaster",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-prophecy",
-      "name": "The Prophecy"
+      "name": "The Prophecy",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-puppet-master",
-      "name": "Puppet Master"
+      "name": "Puppet Master",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-demonic-toys",
-      "name": "Demonic Toys"
+      "name": "Demonic Toys",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-childs-play",
-      "name": "Child's Play"
+      "name": "Child's Play",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-critters",
-      "name": "Critters"
+      "name": "Critters",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-ghoulies",
-      "name": "Ghoulies"
+      "name": "Ghoulies",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-pumpkinhead",
-      "name": "Pumpkinhead"
+      "name": "Pumpkinhead",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-leprechaun",
-      "name": "Leprechaun"
+      "name": "Leprechaun",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-tremors",
-      "name": "Tremors"
+      "name": "Tremors",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-c-h-u-d",
-      "name": "C.H.U.D."
+      "name": "C.H.U.D.",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-howling",
-      "name": "The Howling"
+      "name": "The Howling",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-basket-case",
-      "name": "Basket Case"
+      "name": "Basket Case",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-re-animator",
-      "name": "Re-Animator"
+      "name": "Re-Animator",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-return-of-the-living-dead",
-      "name": "Return of the Living Dead"
+      "name": "Return of the Living Dead",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-toxic-avenger",
-      "name": "The Toxic Avenger"
+      "name": "The Toxic Avenger",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-romeros-dead",
-      "name": "Romero's Dead"
+      "name": "Romero's Dead",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-scream",
-      "name": "Scream"
+      "name": "Scream",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-saw",
-      "name": "Saw"
+      "name": "Saw",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-final-destination",
-      "name": "Final Destination"
+      "name": "Final Destination",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-i-know-what-you-did-last-summer",
-      "name": "I Know What You Did Last Summer"
+      "name": "I Know What You Did Last Summer",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-conjuring-universe",
-      "name": "The Conjuring Universe"
+      "name": "The Conjuring Universe",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-blackwell-ghost",
-      "name": "The Blackwell Ghost"
+      "name": "The Blackwell Ghost",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-paranormal-activity",
-      "name": "Paranormal Activity"
+      "name": "Paranormal Activity",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-insidious",
-      "name": "Insidious"
+      "name": "Insidious",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-sinister",
-      "name": "Sinister"
+      "name": "Sinister",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-v-h-s",
-      "name": "V/H/S"
+      "name": "V/H/S",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-phantasm",
-      "name": "Phantasm"
+      "name": "Phantasm",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-hellraiser",
-      "name": "Hellraiser"
+      "name": "Hellraiser",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-night-of-the-demons",
-      "name": "Night of the Demons"
+      "name": "Night of the Demons",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-the-gate",
-      "name": "The Gate"
+      "name": "The Gate",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-subspecies",
-      "name": "Subspecies"
+      "name": "Subspecies",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-waxwork",
-      "name": "Waxwork"
+      "name": "Waxwork",
+      "showInHome": false
     },
     {
       "type": "series",
       "id": "fh-yokai-monsters",
-      "name": "Yokai Monsters"
+      "name": "Yokai Monsters",
+      "showInHome": false
     }
   ],
   "behaviorHints": {
