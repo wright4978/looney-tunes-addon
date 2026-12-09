@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0120524",
+   "type": "movie",
+   "name": "Wishmaster",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0120524.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120524/img"
+  },
+  {
+   "id": "tt0156182",
+   "type": "movie",
+   "name": "Wishmaster 2: Evil Never Dies",
+   "releaseInfo": "1999",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0156182.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0156182/img"
+  },
+  {
+   "id": "tt0254871",
+   "type": "movie",
+   "name": "Wishmaster 3: Beyond the Gates of Hell",
+   "releaseInfo": "2001",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0254871.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0254871/img"
+  },
+  {
+   "id": "tt0254872",
+   "type": "movie",
+   "name": "Wishmaster 4: The Prophecy Fulfilled",
+   "releaseInfo": "2002",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0254872.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0254872/img"
+  }
+ ]
+}

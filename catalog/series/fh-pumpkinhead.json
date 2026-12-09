@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0095925",
+   "type": "movie",
+   "name": "Pumpkinhead",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0095925.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095925/img"
+  },
+  {
+   "id": "tt0110913",
+   "type": "movie",
+   "name": "Pumpkinhead II: Blood Wings",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0110913.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0110913/img"
+  },
+  {
+   "id": "tt0780593",
+   "type": "movie",
+   "name": "Pumpkinhead: Ashes to Ashes",
+   "releaseInfo": "2006",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0780593.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0780593/img"
+  },
+  {
+   "id": "tt0790816",
+   "type": "movie",
+   "name": "Pumpkinhead: Blood Feud",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0790816.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0790816/img"
+  }
+ ]
+}

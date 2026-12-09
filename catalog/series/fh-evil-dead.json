@@ -1,0 +1,68 @@
+{
+ "metas": [
+  {
+   "id": "tt0078503",
+   "type": "movie",
+   "name": "Within the Woods",
+   "releaseInfo": "1978",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0078503.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0078503/img"
+  },
+  {
+   "id": "tt0083907",
+   "type": "movie",
+   "name": "The Evil Dead",
+   "releaseInfo": "1981",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0083907.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083907/img"
+  },
+  {
+   "id": "tt0092991",
+   "type": "movie",
+   "name": "Evil Dead II",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0092991.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0092991/img"
+  },
+  {
+   "id": "tt0106308",
+   "type": "movie",
+   "name": "Army of Darkness",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0106308.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106308/img"
+  },
+  {
+   "id": "tt1288558",
+   "type": "movie",
+   "name": "Evil Dead",
+   "releaseInfo": "2013",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1288558.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1288558/img"
+  },
+  {
+   "id": "tt13345606",
+   "type": "movie",
+   "name": "Evil Dead Rise",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt13345606.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13345606/img"
+  },
+  {
+   "id": "tt31170389",
+   "type": "movie",
+   "name": "Evil Dead Burn",
+   "releaseInfo": "2026",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt31170389.jpg",
+   "background": "https://images.metahub.space/background/medium/tt31170389/img"
+  },
+  {
+   "id": "tt4189022",
+   "type": "series",
+   "name": "Ash vs Evil Dead",
+   "releaseInfo": "2015",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt4189022.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4189022/img"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0095583",
+   "type": "movie",
+   "name": "Maniac Cop",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0095583.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095583/img"
+  },
+  {
+   "id": "tt0100107",
+   "type": "movie",
+   "name": "Maniac Cop 2",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0100107.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100107/img"
+  },
+  {
+   "id": "tt0104808",
+   "type": "movie",
+   "name": "Maniac Cop 3: Badge of Silence",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0104808.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0104808/img"
+  }
+ ]
+}

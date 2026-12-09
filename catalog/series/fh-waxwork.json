@@ -1,0 +1,20 @@
+{
+ "metas": [
+  {
+   "id": "tt0096426",
+   "type": "movie",
+   "name": "Waxwork",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0096426.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0096426/img"
+  },
+  {
+   "id": "tt0105792",
+   "type": "movie",
+   "name": "Waxwork II: Lost in Time",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0105792.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0105792/img"
+  }
+ ]
+}

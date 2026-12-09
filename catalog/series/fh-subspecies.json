@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0103002",
+   "type": "movie",
+   "name": "Subspecies",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0103002.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0103002/img"
+  },
+  {
+   "id": "tt0106436",
+   "type": "movie",
+   "name": "Bloodstone: Subspecies II",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0106436.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106436/img"
+  },
+  {
+   "id": "tt0109302",
+   "type": "movie",
+   "name": "Bloodlust: Subspecies III",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0109302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0109302/img"
+  },
+  {
+   "id": "tt0120428",
+   "type": "movie",
+   "name": "Vampire Journals",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0120428.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120428/img"
+  },
+  {
+   "id": "tt0181315",
+   "type": "movie",
+   "name": "Subspecies 4: Bloodstorm",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0181315.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0181315/img"
+  },
+  {
+   "id": "tt11075540",
+   "type": "movie",
+   "name": "Subspecies V: Blood Rise",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt11075540.jpg",
+   "background": "https://images.metahub.space/background/medium/tt11075540/img"
+  }
+ ]
+}

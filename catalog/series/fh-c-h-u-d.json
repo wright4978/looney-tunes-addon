@@ -1,0 +1,20 @@
+{
+ "metas": [
+  {
+   "id": "tt0087015",
+   "type": "movie",
+   "name": "C.H.U.D.",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0087015.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087015/img"
+  },
+  {
+   "id": "tt0097001",
+   "type": "movie",
+   "name": "C.H.U.D. II: Bud the Chud",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0097001.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097001/img"
+  }
+ ]
+}

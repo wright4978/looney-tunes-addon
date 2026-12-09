@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0093624",
+   "type": "movie",
+   "name": "Night of the Demons",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0093624.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0093624/img"
+  },
+  {
+   "id": "tt0110667",
+   "type": "movie",
+   "name": "Night of the Demons 2",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0110667.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0110667/img"
+  },
+  {
+   "id": "tt0116073",
+   "type": "movie",
+   "name": "Night of the Demons 3",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0116073.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0116073/img"
+  },
+  {
+   "id": "tt1268809",
+   "type": "movie",
+   "name": "Night of the Demons",
+   "releaseInfo": "2009",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1268809.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1268809/img"
+  }
+ ]
+}

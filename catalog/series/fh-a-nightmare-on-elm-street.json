@@ -1,0 +1,92 @@
+{
+ "metas": [
+  {
+   "id": "tt0087800",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0087800.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087800/img"
+  },
+  {
+   "id": "tt0089686",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street 2: Freddy's Revenge",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0089686.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0089686/img"
+  },
+  {
+   "id": "tt0093629",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street 3: Dream Warriors",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0093629.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0093629/img"
+  },
+  {
+   "id": "tt0095742",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street 4: The Dream Master",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0095742.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095742/img"
+  },
+  {
+   "id": "tt0097981",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street 5: The Dream Child",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0097981.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097981/img"
+  },
+  {
+   "id": "tt0101917",
+   "type": "movie",
+   "name": "Freddy's Dead: The Final Nightmare",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0101917.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0101917/img"
+  },
+  {
+   "id": "tt0111686",
+   "type": "movie",
+   "name": "Wes Craven's New Nightmare",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0111686.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0111686/img"
+  },
+  {
+   "id": "tt0329101",
+   "type": "movie",
+   "name": "Freddy vs. Jason",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0329101.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0329101/img"
+  },
+  {
+   "id": "tt1179056",
+   "type": "movie",
+   "name": "A Nightmare on Elm Street",
+   "releaseInfo": "2010",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1179056.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1179056/img"
+  },
+  {
+   "id": "tt0094466",
+   "type": "series",
+   "name": "Freddy's Nightmares",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0094466.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0094466/img"
+  },
+  {
+   "id": "tt1510985",
+   "type": "movie",
+   "name": "Never Sleep Again: The Elm Street Legacy",
+   "releaseInfo": "2010",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1510985.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1510985/img"
+  }
+ ]
+}

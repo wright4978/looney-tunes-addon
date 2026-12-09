@@ -1,0 +1,68 @@
+{
+ "metas": [
+  {
+   "id": "tt0100814",
+   "type": "movie",
+   "name": "Tremors",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0100814.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100814/img"
+  },
+  {
+   "id": "tt0114720",
+   "type": "movie",
+   "name": "Tremors 2: Aftershocks",
+   "releaseInfo": "1996",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0114720.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0114720/img"
+  },
+  {
+   "id": "tt0259685",
+   "type": "movie",
+   "name": "Tremors 3: Back to Perfection",
+   "releaseInfo": "2001",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0259685.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0259685/img"
+  },
+  {
+   "id": "tt0334541",
+   "type": "movie",
+   "name": "Tremors 4: The Legend Begins",
+   "releaseInfo": "2004",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0334541.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0334541/img"
+  },
+  {
+   "id": "tt4180514",
+   "type": "movie",
+   "name": "Tremors 5: Bloodlines",
+   "releaseInfo": "2015",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt4180514.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4180514/img"
+  },
+  {
+   "id": "tt6086082",
+   "type": "movie",
+   "name": "Tremors: A Cold Day in Hell",
+   "releaseInfo": "2018",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt6086082.jpg",
+   "background": "https://images.metahub.space/background/medium/tt6086082/img"
+  },
+  {
+   "id": "tt8322060",
+   "type": "movie",
+   "name": "Tremors: Shrieker Island",
+   "releaseInfo": "2020",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt8322060.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8322060/img"
+  },
+  {
+   "id": "tt0327375",
+   "type": "series",
+   "name": "Tremors: The Series",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0327375.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0327375/img"
+  }
+ ]
+}

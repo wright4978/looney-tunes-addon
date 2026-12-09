@@ -1,0 +1,68 @@
+{
+ "metas": [
+  {
+   "id": "tt0054215",
+   "type": "movie",
+   "name": "Psycho",
+   "releaseInfo": "1960",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0054215.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0054215/img"
+  },
+  {
+   "id": "tt0086154",
+   "type": "movie",
+   "name": "Psycho II",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0086154.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086154/img"
+  },
+  {
+   "id": "tt0091799",
+   "type": "movie",
+   "name": "Psycho III",
+   "releaseInfo": "1986",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0091799.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0091799/img"
+  },
+  {
+   "id": "tt0092622",
+   "type": "movie",
+   "name": "Bates Motel",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0092622.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0092622/img"
+  },
+  {
+   "id": "tt0102724",
+   "type": "movie",
+   "name": "Psycho IV: The Beginning",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0102724.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0102724/img"
+  },
+  {
+   "id": "tt0155975",
+   "type": "movie",
+   "name": "Psycho",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0155975.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0155975/img"
+  },
+  {
+   "id": "tt2188671",
+   "type": "series",
+   "name": "Bates Motel",
+   "releaseInfo": "2013",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt2188671.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2188671/img"
+  },
+  {
+   "id": "tt4372240",
+   "type": "movie",
+   "name": "78/52",
+   "releaseInfo": "2017",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt4372240.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4372240/img"
+  }
+ ]
+}

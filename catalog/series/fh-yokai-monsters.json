@@ -1,0 +1,44 @@
+{
+ "metas": [
+  {
+   "id": "tt0200301",
+   "type": "movie",
+   "name": "Yokai Monsters: 100 Monsters",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0200301.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0200301/img"
+  },
+  {
+   "id": "tt0164402",
+   "type": "movie",
+   "name": "Yokai Monsters: Spook Warfare",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0164402.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0164402/img"
+  },
+  {
+   "id": "tt0202627",
+   "type": "movie",
+   "name": "Yokai Monsters: Along with Ghosts",
+   "releaseInfo": "1969",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0202627.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0202627/img"
+  },
+  {
+   "id": "tt0425661",
+   "type": "movie",
+   "name": "The Great Yokai War",
+   "releaseInfo": "2005",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0425661.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0425661/img"
+  },
+  {
+   "id": "tt13967368",
+   "type": "movie",
+   "name": "The Great Yokai War: Guardians",
+   "releaseInfo": "2021",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt13967368.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13967368/img"
+  }
+ ]
+}

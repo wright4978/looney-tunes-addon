@@ -1,0 +1,44 @@
+{
+ "metas": [
+  {
+   "id": "tt0086320",
+   "type": "movie",
+   "name": "Sleepaway Camp",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0086320.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086320/img"
+  },
+  {
+   "id": "tt0096118",
+   "type": "movie",
+   "name": "Sleepaway Camp II: Unhappy Campers",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0096118.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0096118/img"
+  },
+  {
+   "id": "tt0096119",
+   "type": "movie",
+   "name": "Sleepaway Camp III: Teenage Wasteland",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0096119.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0096119/img"
+  },
+  {
+   "id": "tt0382943",
+   "type": "movie",
+   "name": "Return to Sleepaway Camp",
+   "releaseInfo": "2008",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0382943.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0382943/img"
+  },
+  {
+   "id": "tt2222430",
+   "type": "movie",
+   "name": "Sleepaway Camp IV: The Survivor",
+   "releaseInfo": "2012",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt2222430.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2222430/img"
+  }
+ ]
+}

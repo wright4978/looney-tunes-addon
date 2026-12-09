@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0104083",
+   "type": "movie",
+   "name": "Demonic Toys",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0104083.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0104083/img"
+  },
+  {
+   "id": "tt0106743",
+   "type": "movie",
+   "name": "Dollman vs. Demonic Toys",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0106743.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106743/img"
+  },
+  {
+   "id": "tt1444258",
+   "type": "movie",
+   "name": "Demonic Toys: Personal Demons",
+   "releaseInfo": "2010",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1444258.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1444258/img"
+  },
+  {
+   "id": "tt15195272",
+   "type": "movie",
+   "name": "Baby Oopsie",
+   "releaseInfo": "2021",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt15195272.jpg",
+   "background": "https://images.metahub.space/background/medium/tt15195272/img"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0090190",
+   "type": "movie",
+   "name": "The Toxic Avenger",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0090190.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0090190/img"
+  },
+  {
+   "id": "tt0098503",
+   "type": "movie",
+   "name": "The Toxic Avenger Part II",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0098503.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0098503/img"
+  },
+  {
+   "id": "tt0098502",
+   "type": "movie",
+   "name": "The Toxic Avenger Part III: The Last Temptation of Toxie",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0098502.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0098502/img"
+  },
+  {
+   "id": "tt0212879",
+   "type": "movie",
+   "name": "Citizen Toxie: The Toxic Avenger IV",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0212879.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0212879/img"
+  },
+  {
+   "id": "tt1633359",
+   "type": "movie",
+   "name": "The Toxic Avenger",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt1633359.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1633359/img"
+  },
+  {
+   "id": "tt0173344",
+   "type": "series",
+   "name": "Toxic Crusaders",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0173344.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0173344/img"
+  }
+ ]
+}
