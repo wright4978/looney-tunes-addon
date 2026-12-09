@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0083624",
+   "type": "movie",
+   "name": "Basket Case",
+   "releaseInfo": "1982",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0083624.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083624/img"
+  },
+  {
+   "id": "tt0099108",
+   "type": "movie",
+   "name": "Basket Case 2",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0099108.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0099108/img"
+  },
+  {
+   "id": "tt0103773",
+   "type": "movie",
+   "name": "Basket Case 3: The Progeny",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0103773.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0103773/img"
+  }
+ ]
+}

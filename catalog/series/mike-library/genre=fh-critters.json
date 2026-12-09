@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0090887",
+   "type": "movie",
+   "name": "Critters",
+   "releaseInfo": "1986",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0090887.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0090887/img"
+  },
+  {
+   "id": "tt0094919",
+   "type": "movie",
+   "name": "Critters 2: The Main Course",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0094919.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0094919/img"
+  },
+  {
+   "id": "tt0101627",
+   "type": "movie",
+   "name": "Critters 3",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0101627.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0101627/img"
+  },
+  {
+   "id": "tt0101628",
+   "type": "movie",
+   "name": "Critters 4",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0101628.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0101628/img"
+  },
+  {
+   "id": "tt8026466",
+   "type": "series",
+   "name": "Critters: A New Binge",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt8026466.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8026466/img"
+  },
+  {
+   "id": "tt10240612",
+   "type": "movie",
+   "name": "Critters Attack!",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt10240612.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10240612/img"
+  }
+ ]
+}

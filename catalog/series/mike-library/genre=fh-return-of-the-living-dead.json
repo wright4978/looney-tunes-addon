@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0089907",
+   "type": "movie",
+   "name": "The Return of the Living Dead",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0089907.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0089907/img"
+  },
+  {
+   "id": "tt0095990",
+   "type": "movie",
+   "name": "Return of the Living Dead Part II",
+   "releaseInfo": "1988",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0095990.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0095990/img"
+  },
+  {
+   "id": "tt0107953",
+   "type": "movie",
+   "name": "Return of the Living Dead 3",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0107953.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107953/img"
+  },
+  {
+   "id": "tt0411805",
+   "type": "movie",
+   "name": "Return of the Living Dead: Necropolis",
+   "releaseInfo": "2005",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0411805.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0411805/img"
+  },
+  {
+   "id": "tt0411806",
+   "type": "movie",
+   "name": "Return of the Living Dead: Rave to the Grave",
+   "releaseInfo": "2005",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0411806.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0411806/img"
+  },
+  {
+   "id": "tt2011972",
+   "type": "movie",
+   "name": "More Brains! A Return to the Living Dead",
+   "releaseInfo": "2011",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt2011972.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2011972/img"
+  }
+ ]
+}

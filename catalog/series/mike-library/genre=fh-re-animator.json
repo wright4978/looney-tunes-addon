@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0089885",
+   "type": "movie",
+   "name": "Re-Animator",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0089885.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0089885/img"
+  },
+  {
+   "id": "tt0099180",
+   "type": "movie",
+   "name": "Bride of Re-Animator",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0099180.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0099180/img"
+  },
+  {
+   "id": "tt0222812",
+   "type": "movie",
+   "name": "Beyond Re-Animator",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0222812.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0222812/img"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0089200",
+   "type": "movie",
+   "name": "Ghoulies",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0089200.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0089200/img"
+  },
+  {
+   "id": "tt0093091",
+   "type": "movie",
+   "name": "Ghoulies II",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0093091.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0093091/img"
+  },
+  {
+   "id": "tt0097429",
+   "type": "movie",
+   "name": "Ghoulies III: Ghoulies Go to College",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0097429.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097429/img"
+  },
+  {
+   "id": "tt0109895",
+   "type": "movie",
+   "name": "Ghoulies IV",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0109895.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0109895/img"
+  }
+ ]
+}

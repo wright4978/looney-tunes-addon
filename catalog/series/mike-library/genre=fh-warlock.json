@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0098622",
+   "type": "movie",
+   "name": "Warlock",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0098622.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0098622/img"
+  },
+  {
+   "id": "tt0108517",
+   "type": "movie",
+   "name": "Warlock: The Armageddon",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0108517.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0108517/img"
+  },
+  {
+   "id": "tt0157171",
+   "type": "movie",
+   "name": "Warlock III: The End of Innocence",
+   "releaseInfo": "1999",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0157171.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0157171/img"
+  }
+ ]
+}

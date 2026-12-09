@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0090327",
+   "type": "movie",
+   "name": "Witchboard",
+   "releaseInfo": "1986",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0090327.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0090327/img"
+  },
+  {
+   "id": "tt0108577",
+   "type": "movie",
+   "name": "Witchboard 2: The Devil's Doorway",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0108577.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0108577/img"
+  },
+  {
+   "id": "tt0114957",
+   "type": "movie",
+   "name": "Witchboard III: The Possession",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0114957.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0114957/img"
+  },
+  {
+   "id": "tt2256055",
+   "type": "movie",
+   "name": "Witchboard",
+   "releaseInfo": "2024",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt2256055.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2256055/img"
+  }
+ ]
+}

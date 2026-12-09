@@ -1,0 +1,68 @@
+{
+ "metas": [
+  {
+   "id": "tt0107387",
+   "type": "movie",
+   "name": "Leprechaun",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0107387.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107387/img"
+  },
+  {
+   "id": "tt0110329",
+   "type": "movie",
+   "name": "Leprechaun 2",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0110329.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0110329/img"
+  },
+  {
+   "id": "tt0113636",
+   "type": "movie",
+   "name": "Leprechaun 3",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0113636.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0113636/img"
+  },
+  {
+   "id": "tt0116861",
+   "type": "movie",
+   "name": "Leprechaun 4: In Space",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0116861.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0116861/img"
+  },
+  {
+   "id": "tt0209095",
+   "type": "movie",
+   "name": "Leprechaun in the Hood",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0209095.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0209095/img"
+  },
+  {
+   "id": "tt0339294",
+   "type": "movie",
+   "name": "Leprechaun: Back 2 tha Hood",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt0339294.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0339294/img"
+  },
+  {
+   "id": "tt2345613",
+   "type": "movie",
+   "name": "Leprechaun: Origins",
+   "releaseInfo": "2014",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt2345613.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2345613/img"
+  },
+  {
+   "id": "tt8155182",
+   "type": "movie",
+   "name": "Leprechaun Returns",
+   "releaseInfo": "2018",
+   "poster": "https://wright4978.github.io/poster-frames/fh/tt8155182.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8155182/img"
+  }
+ ]
+}
