@@ -1,345 +1,565 @@
 {
- "id": "com.mikewright.looneytunes.titlecards",
- "version": "1.13.0",
- "name": "Mike's Animation Catalogs",
- "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
- "resources": [
-  "catalog",
-  {
-   "name": "meta",
-   "types": [
+  "id": "com.mikewright.looneytunes.titlecards",
+  "version": "1.14.0",
+  "name": "Mike's Animation Catalogs",
+  "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series"
+      ],
+      "idPrefixes": [
+        "mg_"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
     "series"
-   ],
-   "idPrefixes": [
-    "mg_"
-   ]
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "lt-harman-ising-1930-1933",
+      "name": "Harman–Ising | 1930–1933",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-early-schlesinger-1933-1936",
+      "name": "Early Schlesinger | 1933–1937",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-friz-freleng-1933-1965",
+      "name": "Friz Freleng | 1933–1965",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-tex-avery-1935-1941",
+      "name": "Tex Avery | 1935–1941",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-frank-tashlin-1936-1946",
+      "name": "Frank Tashlin | 1936–1946",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-bob-clampett-1937-1947",
+      "name": "Bob Clampett | 1937–1947",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-chuck-jones-1938-1965",
+      "name": "Chuck Jones | 1938–1965",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-hardaway-dalton-1934-1940",
+      "name": "Hardaway & Dalton | 1934–1940",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-norman-mccabe-1941-1943",
+      "name": "Norman McCabe | 1941–1943",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-arthur-davis-1946-1962",
+      "name": "Arthur Davis | 1946–1962",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-robert-mckimson-1945-1969",
+      "name": "Robert McKimson | 1945–1969",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-depatie-freleng-1964-1967",
+      "name": "DePatie–Freleng | 1964–1967",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-seven-arts-1967-1969",
+      "name": "Seven Arts | 1967–1969",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-private-snafu-blooper-reel-1938-1946",
+      "name": "Wartime & Government Shorts | 1938–1957",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-beavis",
+      "name": "Beavis and Butt-Head",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-daria",
+      "name": "Daria",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-anthologies",
+      "name": "Anthologies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-standalone",
+      "name": "Standalone Series",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-simpsons",
+      "name": "The Simpsons",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-futurama",
+      "name": "Futurama",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-disenchantment",
+      "name": "Disenchantment",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-animated",
+      "name": "Animated",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-live-action",
+      "name": "Live Action",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-tim-eric",
+      "name": "Tim & Eric",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-action",
+      "name": "Action",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-syndicated",
+      "name": "Syndicated",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-music",
+      "name": "Music",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "crc-collection",
+      "name": "Criterion Collection",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-other",
+      "name": "Shorts & Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-universal",
+      "name": "Universal"
+    },
+    {
+      "type": "movie",
+      "id": "sh-hammer",
+      "name": "Hammer"
+    },
+    {
+      "type": "movie",
+      "id": "sh-amicus",
+      "name": "Amicus"
+    },
+    {
+      "type": "movie",
+      "id": "sh-prc",
+      "name": "Poverty Row"
+    },
+    {
+      "type": "movie",
+      "id": "sh-toho",
+      "name": "Toho"
+    },
+    {
+      "type": "movie",
+      "id": "sh-shaw",
+      "name": "Shaw Brothers"
+    },
+    {
+      "type": "movie",
+      "id": "sh-columbia",
+      "name": "Columbia"
+    },
+    {
+      "type": "movie",
+      "id": "sh-paramount",
+      "name": "Paramount"
+    },
+    {
+      "type": "movie",
+      "id": "fm-bergman",
+      "name": "Ingmar Bergman"
+    },
+    {
+      "type": "movie",
+      "id": "fm-welles",
+      "name": "Orson Welles"
+    },
+    {
+      "type": "movie",
+      "id": "fm-edwood",
+      "name": "Ed Wood"
+    },
+    {
+      "type": "movie",
+      "id": "fm-pasolini",
+      "name": "Pier Paolo Pasolini"
+    },
+    {
+      "type": "series",
+      "id": "fh-friday-the-13th",
+      "name": "Friday the 13th"
+    },
+    {
+      "type": "series",
+      "id": "fh-a-nightmare-on-elm-street",
+      "name": "A Nightmare on Elm Street"
+    },
+    {
+      "type": "series",
+      "id": "fh-evil-dead",
+      "name": "Evil Dead"
+    },
+    {
+      "type": "series",
+      "id": "fh-halloween",
+      "name": "Halloween"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-texas-chain-saw-massacre",
+      "name": "The Texas Chain Saw Massacre"
+    },
+    {
+      "type": "series",
+      "id": "fh-sleepaway-camp",
+      "name": "Sleepaway Camp"
+    },
+    {
+      "type": "series",
+      "id": "fh-maniac-cop",
+      "name": "Maniac Cop"
+    },
+    {
+      "type": "series",
+      "id": "fh-psycho",
+      "name": "Psycho"
+    },
+    {
+      "type": "series",
+      "id": "fh-witchboard",
+      "name": "Witchboard"
+    },
+    {
+      "type": "series",
+      "id": "fh-warlock",
+      "name": "Warlock"
+    },
+    {
+      "type": "series",
+      "id": "fh-wishmaster",
+      "name": "Wishmaster"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-prophecy",
+      "name": "The Prophecy"
+    },
+    {
+      "type": "series",
+      "id": "fh-puppet-master",
+      "name": "Puppet Master"
+    },
+    {
+      "type": "series",
+      "id": "fh-demonic-toys",
+      "name": "Demonic Toys"
+    },
+    {
+      "type": "series",
+      "id": "fh-childs-play",
+      "name": "Child's Play"
+    },
+    {
+      "type": "series",
+      "id": "fh-critters",
+      "name": "Critters"
+    },
+    {
+      "type": "series",
+      "id": "fh-ghoulies",
+      "name": "Ghoulies"
+    },
+    {
+      "type": "series",
+      "id": "fh-pumpkinhead",
+      "name": "Pumpkinhead"
+    },
+    {
+      "type": "series",
+      "id": "fh-leprechaun",
+      "name": "Leprechaun"
+    },
+    {
+      "type": "series",
+      "id": "fh-tremors",
+      "name": "Tremors"
+    },
+    {
+      "type": "series",
+      "id": "fh-c-h-u-d",
+      "name": "C.H.U.D."
+    },
+    {
+      "type": "series",
+      "id": "fh-the-howling",
+      "name": "The Howling"
+    },
+    {
+      "type": "series",
+      "id": "fh-basket-case",
+      "name": "Basket Case"
+    },
+    {
+      "type": "series",
+      "id": "fh-re-animator",
+      "name": "Re-Animator"
+    },
+    {
+      "type": "series",
+      "id": "fh-return-of-the-living-dead",
+      "name": "Return of the Living Dead"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-toxic-avenger",
+      "name": "The Toxic Avenger"
+    },
+    {
+      "type": "series",
+      "id": "fh-romeros-dead",
+      "name": "Romero's Dead"
+    },
+    {
+      "type": "series",
+      "id": "fh-scream",
+      "name": "Scream"
+    },
+    {
+      "type": "series",
+      "id": "fh-saw",
+      "name": "Saw"
+    },
+    {
+      "type": "series",
+      "id": "fh-final-destination",
+      "name": "Final Destination"
+    },
+    {
+      "type": "series",
+      "id": "fh-i-know-what-you-did-last-summer",
+      "name": "I Know What You Did Last Summer"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-conjuring-universe",
+      "name": "The Conjuring Universe"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-blackwell-ghost",
+      "name": "The Blackwell Ghost"
+    },
+    {
+      "type": "series",
+      "id": "fh-paranormal-activity",
+      "name": "Paranormal Activity"
+    },
+    {
+      "type": "series",
+      "id": "fh-insidious",
+      "name": "Insidious"
+    },
+    {
+      "type": "series",
+      "id": "fh-sinister",
+      "name": "Sinister"
+    },
+    {
+      "type": "series",
+      "id": "fh-v-h-s",
+      "name": "V/H/S"
+    },
+    {
+      "type": "series",
+      "id": "fh-phantasm",
+      "name": "Phantasm"
+    },
+    {
+      "type": "series",
+      "id": "fh-hellraiser",
+      "name": "Hellraiser"
+    },
+    {
+      "type": "series",
+      "id": "fh-night-of-the-demons",
+      "name": "Night of the Demons"
+    },
+    {
+      "type": "series",
+      "id": "fh-the-gate",
+      "name": "The Gate"
+    },
+    {
+      "type": "series",
+      "id": "fh-subspecies",
+      "name": "Subspecies"
+    },
+    {
+      "type": "series",
+      "id": "fh-waxwork",
+      "name": "Waxwork"
+    },
+    {
+      "type": "series",
+      "id": "fh-yokai-monsters",
+      "name": "Yokai Monsters"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
   }
- ],
- "types": [
-  "movie",
-  "series"
- ],
- "catalogs": [
-  {
-   "type": "movie",
-   "id": "lt-harman-ising-1930-1933",
-   "name": "Harman–Ising | 1930–1933",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-early-schlesinger-1933-1936",
-   "name": "Early Schlesinger | 1933–1937",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-friz-freleng-1933-1965",
-   "name": "Friz Freleng | 1933–1965",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-tex-avery-1935-1941",
-   "name": "Tex Avery | 1935–1941",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-frank-tashlin-1936-1946",
-   "name": "Frank Tashlin | 1936–1946",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-bob-clampett-1937-1947",
-   "name": "Bob Clampett | 1937–1947",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-chuck-jones-1938-1965",
-   "name": "Chuck Jones | 1938–1965",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-hardaway-dalton-1934-1940",
-   "name": "Hardaway & Dalton | 1934–1940",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-norman-mccabe-1941-1943",
-   "name": "Norman McCabe | 1941–1943",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-arthur-davis-1946-1962",
-   "name": "Arthur Davis | 1946–1962",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-robert-mckimson-1945-1969",
-   "name": "Robert McKimson | 1945–1969",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-depatie-freleng-1964-1967",
-   "name": "DePatie–Freleng | 1964–1967",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-seven-arts-1967-1969",
-   "name": "Seven Arts | 1967–1969",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "lt-private-snafu-blooper-reel-1938-1946",
-   "name": "Wartime & Government Shorts | 1938–1957",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mtv-beavis",
-   "name": "Beavis and Butt-Head",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mtv-daria",
-   "name": "Daria",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mtv-anthologies",
-   "name": "Anthologies",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mtv-standalone",
-   "name": "Standalone Series",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mg-simpsons",
-   "name": "The Simpsons",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mg-futurama",
-   "name": "Futurama",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "mg-disenchantment",
-   "name": "Disenchantment",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "as-animated",
-   "name": "Animated",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "as-live-action",
-   "name": "Live Action",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "as-tim-eric",
-   "name": "Tim & Eric",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "as-action",
-   "name": "Action",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "as-syndicated",
-   "name": "Syndicated",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-lynch-films",
-   "name": "Films",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-lynch-tv",
-   "name": "TV",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-lynch-shorts",
-   "name": "Shorts",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-lynch-music",
-   "name": "Music",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-lynch-docs",
-   "name": "Documentaries",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "crc-collection",
-   "name": "Criterion Collection",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-akerman-films",
-   "name": "Films",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-akerman-docs",
-   "name": "Documentaries",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-akerman-shorts",
-   "name": "Shorts",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-wenders-films",
-   "name": "Films",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-wenders-docs",
-   "name": "Documentaries",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-wenders-shorts",
-   "name": "Shorts",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-fellini-films",
-   "name": "Films",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-fellini-other",
-   "name": "Shorts & Documentaries",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-varda-films",
-   "name": "Films",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-varda-docs",
-   "name": "Documentaries",
-   "showInHome": false
-  },
-  {
-   "type": "series",
-   "id": "fm-varda-shorts",
-   "name": "Shorts",
-   "showInHome": false
-  },
-  {
-   "type": "movie",
-   "id": "sh-universal",
-   "name": "Universal"
-  },
-  {
-   "type": "movie",
-   "id": "sh-hammer",
-   "name": "Hammer"
-  },
-  {
-   "type": "movie",
-   "id": "sh-amicus",
-   "name": "Amicus"
-  },
-  {
-   "type": "movie",
-   "id": "sh-prc",
-   "name": "Poverty Row"
-  },
-  {
-   "type": "movie",
-   "id": "sh-toho",
-   "name": "Toho"
-  },
-  {
-   "type": "movie",
-   "id": "sh-shaw",
-   "name": "Shaw Brothers"
-  },
-  {
-   "type": "movie",
-   "id": "sh-columbia",
-   "name": "Columbia"
-  },
-  {
-   "type": "movie",
-   "id": "sh-paramount",
-   "name": "Paramount"
-  },
-  {
-   "type": "movie",
-   "id": "fm-bergman",
-   "name": "Ingmar Bergman"
-  },
-  {
-   "type": "movie",
-   "id": "fm-welles",
-   "name": "Orson Welles"
-  },
-  {
-   "type": "movie",
-   "id": "fm-edwood",
-   "name": "Ed Wood"
-  },
-  {
-   "type": "movie",
-   "id": "fm-pasolini",
-   "name": "Pier Paolo Pasolini"
-  }
- ],
- "behaviorHints": {
-  "configurable": false
- }
 }
