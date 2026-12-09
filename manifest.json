@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.20.0",
+  "version": "1.20.1",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -784,38 +784,8 @@
     },
     {
       "type": "series",
-      "id": "sg-anthology-1940s",
-      "name": "1940s",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "sg-anthology-1960s",
-      "name": "1960s",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "sg-anthology-1970s",
-      "name": "1970s",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "sg-anthology-1980s",
-      "name": "1980s",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "sg-anthology-1990s",
-      "name": "1990s",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "sg-anthology-2010s-plus",
-      "name": "2010s+",
+      "id": "sg-anthology-movies",
+      "name": "Movies",
       "showInHome": false
     },
     {
