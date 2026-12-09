@@ -1,0 +1,212 @@
+{
+ "metas": [
+  {
+   "id": "tt0037635",
+   "type": "movie",
+   "name": "Dead of Night",
+   "releaseInfo": "1945",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0037635.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0037635/img"
+  },
+  {
+   "id": "tt0056552",
+   "type": "movie",
+   "name": "Tales of Terror",
+   "releaseInfo": "1962",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0056552.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0056552/img"
+  },
+  {
+   "id": "tt0057603",
+   "type": "movie",
+   "name": "Black Sabbath",
+   "releaseInfo": "1963",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0057603.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0057603/img"
+  },
+  {
+   "id": "tt0058279",
+   "type": "movie",
+   "name": "Kwaidan",
+   "releaseInfo": "1964",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0058279.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0058279/img"
+  },
+  {
+   "id": "tt0059125",
+   "type": "movie",
+   "name": "Dr. Terror's House of Horrors",
+   "releaseInfo": "1965",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0059125.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0059125/img"
+  },
+  {
+   "id": "tt0062384",
+   "type": "movie",
+   "name": "Torture Garden",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0062384.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062384/img"
+  },
+  {
+   "id": "tt0063715",
+   "type": "movie",
+   "name": "Spirits of the Dead",
+   "releaseInfo": "1968",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0063715.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0063715/img"
+  },
+  {
+   "id": "tt0065854",
+   "type": "movie",
+   "name": "The House That Dripped Blood",
+   "releaseInfo": "1971",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0065854.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0065854/img"
+  },
+  {
+   "id": "tt0069341",
+   "type": "movie",
+   "name": "Tales from the Crypt",
+   "releaseInfo": "1972",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0069341.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0069341/img"
+  },
+  {
+   "id": "tt0068230",
+   "type": "movie",
+   "name": "Asylum",
+   "releaseInfo": "1972",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0068230.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0068230/img"
+  },
+  {
+   "id": "tt0070868",
+   "type": "movie",
+   "name": "The Vault of Horror",
+   "releaseInfo": "1973",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0070868.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0070868/img"
+  },
+  {
+   "id": "tt0070078",
+   "type": "movie",
+   "name": "From Beyond the Grave",
+   "releaseInfo": "1974",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0070078.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0070078/img"
+  },
+  {
+   "id": "tt0073820",
+   "type": "movie",
+   "name": "Trilogy of Terror",
+   "releaseInfo": "1975",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0073820.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0073820/img"
+  },
+  {
+   "id": "tt0076853",
+   "type": "movie",
+   "name": "The Uncanny",
+   "releaseInfo": "1977",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0076853.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0076853/img"
+  },
+  {
+   "id": "tt0083767",
+   "type": "movie",
+   "name": "Creepshow",
+   "releaseInfo": "1982",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0083767.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0083767/img"
+  },
+  {
+   "id": "tt0086014",
+   "type": "movie",
+   "name": "Nightmares",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0086014.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086014/img"
+  },
+  {
+   "id": "tt0086491",
+   "type": "movie",
+   "name": "Twilight Zone: The Movie",
+   "releaseInfo": "1983",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0086491.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0086491/img"
+  },
+  {
+   "id": "tt0088889",
+   "type": "movie",
+   "name": "Cat's Eye",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0088889.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0088889/img"
+  },
+  {
+   "id": "tt0092796",
+   "type": "movie",
+   "name": "Creepshow 2",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0092796.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0092796/img"
+  },
+  {
+   "id": "tt0091671",
+   "type": "movie",
+   "name": "From a Whisper to a Scream",
+   "releaseInfo": "1987",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0091671.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0091671/img"
+  },
+  {
+   "id": "tt0100740",
+   "type": "movie",
+   "name": "Tales from the Darkside: The Movie",
+   "releaseInfo": "1990",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0100740.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100740/img"
+  },
+  {
+   "id": "tt0106449",
+   "type": "movie",
+   "name": "Body Bags",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0106449.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106449/img"
+  },
+  {
+   "id": "tt0114609",
+   "type": "movie",
+   "name": "Tales from the Hood",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt0114609.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0114609/img"
+  },
+  {
+   "id": "tt1935896",
+   "type": "movie",
+   "name": "The ABCs of Death",
+   "releaseInfo": "2012",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt1935896.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1935896/img"
+  },
+  {
+   "id": "tt4935334",
+   "type": "movie",
+   "name": "Southbound",
+   "releaseInfo": "2015",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt4935334.jpg",
+   "background": "https://images.metahub.space/background/medium/tt4935334/img"
+  },
+  {
+   "id": "tt3322892",
+   "type": "movie",
+   "name": "XX",
+   "releaseInfo": "2017",
+   "poster": "https://wright4978.github.io/poster-frames/sg/tt3322892.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3322892/img"
+  }
+ ]
+}
