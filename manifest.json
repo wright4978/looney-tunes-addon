@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -702,6 +702,192 @@
       "type": "series",
       "id": "kj-ultraman",
       "name": "Ultraman",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-1950s",
+      "name": "1950s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-1960s",
+      "name": "1960s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-1970s",
+      "name": "1970s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-1980s",
+      "name": "1980s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-1990s",
+      "name": "1990s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-2000s",
+      "name": "2000s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-horror-2010s-plus",
+      "name": "2010s+",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-christmas",
+      "name": "Christmas",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-halloween",
+      "name": "Halloween",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-thanksgiving",
+      "name": "Thanksgiving",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-valentines",
+      "name": "Valentine's",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-new-years",
+      "name": "New Year's",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-other-holidays",
+      "name": "Other Holidays",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-1940s",
+      "name": "1940s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-1960s",
+      "name": "1960s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-1970s",
+      "name": "1970s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-1980s",
+      "name": "1980s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-1990s",
+      "name": "1990s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-2010s-plus",
+      "name": "2010s+",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-television",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-1950s-60s",
+      "name": "1950s–60s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-1970s",
+      "name": "1970s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-1980s",
+      "name": "1980s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-2000s",
+      "name": "2000s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-2010s",
+      "name": "2010s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-2020s",
+      "name": "2020s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-1960s-70s",
+      "name": "1960s–70s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-1980s",
+      "name": "1980s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-1990s",
+      "name": "1990s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-2000s",
+      "name": "2000s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-2010s-plus",
+      "name": "2010s+",
       "showInHome": false
     }
   ],
