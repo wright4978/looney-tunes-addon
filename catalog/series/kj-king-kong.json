@@ -1,0 +1,76 @@
+{
+ "metas": [
+  {
+   "id": "tt0024216",
+   "type": "movie",
+   "name": "King Kong",
+   "releaseInfo": "1933",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0024216.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0024216/img"
+  },
+  {
+   "id": "tt0024593",
+   "type": "movie",
+   "name": "The Son of Kong",
+   "releaseInfo": "1933",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0024593.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0024593/img"
+  },
+  {
+   "id": "tt0293728",
+   "type": "series",
+   "name": "The King Kong Show",
+   "releaseInfo": "1966",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0293728.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0293728/img"
+  },
+  {
+   "id": "tt0061868",
+   "type": "movie",
+   "name": "King Kong Escapes",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0061868.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0061868/img"
+  },
+  {
+   "id": "tt0074751",
+   "type": "movie",
+   "name": "King Kong",
+   "releaseInfo": "1976",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0074751.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0074751/img"
+  },
+  {
+   "id": "tt0091344",
+   "type": "movie",
+   "name": "King Kong Lives",
+   "releaseInfo": "1986",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0091344.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0091344/img"
+  },
+  {
+   "id": "tt0360717",
+   "type": "movie",
+   "name": "King Kong",
+   "releaseInfo": "2005",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0360717.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0360717/img"
+  },
+  {
+   "id": "tt5462936",
+   "type": "series",
+   "name": "Kong: King of the Apes",
+   "releaseInfo": "2016",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt5462936.jpg",
+   "background": "https://images.metahub.space/background/medium/tt5462936/img"
+  },
+  {
+   "id": "tt3731562",
+   "type": "movie",
+   "name": "Kong: Skull Island",
+   "releaseInfo": "2017",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt3731562.jpg",
+   "background": "https://images.metahub.space/background/medium/tt3731562/img"
+  }
+ ]
+}

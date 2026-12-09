@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0062851",
+   "type": "movie",
+   "name": "Daimajin",
+   "releaseInfo": "1966",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0062851.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062851/img"
+  },
+  {
+   "id": "tt0062853",
+   "type": "movie",
+   "name": "Return of Daimajin",
+   "releaseInfo": "1966",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0062853.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062853/img"
+  },
+  {
+   "id": "tt0062852",
+   "type": "movie",
+   "name": "Wrath of Daimajin",
+   "releaseInfo": "1966",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0062852.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0062852/img"
+  },
+  {
+   "id": "tt1566451",
+   "type": "series",
+   "name": "Daimajin Kanon",
+   "releaseInfo": "2010",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt1566451.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1566451/img"
+  }
+ ]
+}

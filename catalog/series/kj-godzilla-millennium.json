@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "tt0188640",
+   "type": "movie",
+   "name": "Godzilla 2000",
+   "releaseInfo": "1999",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0188640.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0188640/img"
+  },
+  {
+   "id": "tt0255198",
+   "type": "movie",
+   "name": "Godzilla vs. Megaguirus",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0255198.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0255198/img"
+  },
+  {
+   "id": "tt0279112",
+   "type": "movie",
+   "name": "Godzilla, Mothra and King Ghidorah: Giant Monsters All-Out Attack",
+   "releaseInfo": "2001",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0279112.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0279112/img"
+  },
+  {
+   "id": "tt0314111",
+   "type": "movie",
+   "name": "Godzilla Against Mechagodzilla",
+   "releaseInfo": "2002",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0314111.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0314111/img"
+  },
+  {
+   "id": "tt0366526",
+   "type": "movie",
+   "name": "Godzilla: Tokyo S.O.S.",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0366526.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0366526/img"
+  },
+  {
+   "id": "tt0399102",
+   "type": "movie",
+   "name": "Godzilla: Final Wars",
+   "releaseInfo": "2004",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0399102.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0399102/img"
+  }
+ ]
+}

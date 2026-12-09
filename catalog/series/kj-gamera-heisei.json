@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0113142",
+   "type": "movie",
+   "name": "Gamera: Guardian of the Universe",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0113142.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0113142/img"
+  },
+  {
+   "id": "tt0116390",
+   "type": "movie",
+   "name": "Gamera 2: Attack of Legion",
+   "releaseInfo": "1996",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0116390.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0116390/img"
+  },
+  {
+   "id": "tt0184503",
+   "type": "movie",
+   "name": "Gamera 3: Revenge of Iris",
+   "releaseInfo": "1999",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0184503.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0184503/img"
+  }
+ ]
+}

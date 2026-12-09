@@ -1,0 +1,68 @@
+{
+ "metas": [
+  {
+   "id": "tt9015178",
+   "type": "movie",
+   "name": "The Return of Godzilla",
+   "releaseInfo": "1984",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt9015178.jpg",
+   "background": "https://images.metahub.space/background/medium/tt9015178/img"
+  },
+  {
+   "id": "tt0087344",
+   "type": "movie",
+   "name": "Godzilla 1985",
+   "releaseInfo": "1985",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0087344.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0087344/img"
+  },
+  {
+   "id": "tt0097444",
+   "type": "movie",
+   "name": "Godzilla vs. Biollante",
+   "releaseInfo": "1989",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0097444.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0097444/img"
+  },
+  {
+   "id": "tt0101962",
+   "type": "movie",
+   "name": "Godzilla vs. King Ghidorah",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0101962.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0101962/img"
+  },
+  {
+   "id": "tt0104352",
+   "type": "movie",
+   "name": "Godzilla vs. Mothra",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0104352.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0104352/img"
+  },
+  {
+   "id": "tt0107027",
+   "type": "movie",
+   "name": "Godzilla vs. Mechagodzilla II",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0107027.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0107027/img"
+  },
+  {
+   "id": "tt0109916",
+   "type": "movie",
+   "name": "Godzilla vs. SpaceGodzilla",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0109916.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0109916/img"
+  },
+  {
+   "id": "tt0113187",
+   "type": "movie",
+   "name": "Godzilla vs. Destoroyah",
+   "releaseInfo": "1995",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0113187.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0113187/img"
+  }
+ ]
+}
