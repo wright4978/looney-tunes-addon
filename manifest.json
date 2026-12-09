@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.16.0",
+  "version": "1.17.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -888,6 +888,60 @@
       "type": "series",
       "id": "sg-post-apocalyptic-2010s-plus",
       "name": "2010s+",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-giallo",
+      "name": "Giallo",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-ozploitation",
+      "name": "Ozploitation",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-j-horror",
+      "name": "J-Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-k-horror",
+      "name": "K-Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-mexican-horror",
+      "name": "Mexican Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-spanish-horror",
+      "name": "Spanish Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-hong-kong-horror",
+      "name": "Hong Kong Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-category-iii",
+      "name": "Category III",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-new-french-extremity",
+      "name": "New French Extremity",
       "showInHome": false
     }
   ],
