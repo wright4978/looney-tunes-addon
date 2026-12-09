@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.20.2",
+  "version": "1.21.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -616,62 +616,14 @@
     },
     {
       "type": "series",
-      "id": "kj-godzilla-showa",
-      "name": "Showa",
+      "id": "kj-godzilla",
+      "name": "Godzilla",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "kj-godzilla-heisei",
-      "name": "Heisei",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-godzilla-millennium",
-      "name": "Millennium",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-godzilla-reiwa",
-      "name": "Reiwa",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-godzilla-american-monsterverse",
-      "name": "American & MonsterVerse",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-godzilla-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-godzilla-documentaries",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-gamera-showa",
-      "name": "Showa",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-gamera-heisei",
-      "name": "Heisei",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "kj-gamera-modern",
-      "name": "Modern",
+      "id": "kj-gamera",
+      "name": "Gamera",
       "showInHome": false
     },
     {
