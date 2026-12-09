@@ -1,0 +1,20 @@
+{
+ "metas": [
+  {
+   "id": "tt0467923",
+   "type": "movie",
+   "name": "Gamera the Brave",
+   "releaseInfo": "2006",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0467923.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0467923/img"
+  },
+  {
+   "id": "tt23730842",
+   "type": "series",
+   "name": "Gamera Rebirth",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt23730842.jpg",
+   "background": "https://images.metahub.space/background/medium/tt23730842/img"
+  }
+ ]
+}

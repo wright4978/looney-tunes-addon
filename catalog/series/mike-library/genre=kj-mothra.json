@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0055198",
+   "type": "movie",
+   "name": "Mothra",
+   "releaseInfo": "1961",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0055198.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0055198/img"
+  },
+  {
+   "id": "tt0117089",
+   "type": "movie",
+   "name": "Rebirth of Mothra",
+   "releaseInfo": "1996",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0117089.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0117089/img"
+  },
+  {
+   "id": "tt0133104",
+   "type": "movie",
+   "name": "Rebirth of Mothra II",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0133104.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0133104/img"
+  },
+  {
+   "id": "tt0189764",
+   "type": "movie",
+   "name": "Rebirth of Mothra III",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0189764.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0189764/img"
+  }
+ ]
+}
