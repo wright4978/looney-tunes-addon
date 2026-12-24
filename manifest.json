@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.27.0",
+  "version": "1.28.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -8,10 +8,12 @@
     {
       "name": "meta",
       "types": [
-        "series"
+        "series",
+        "movie"
       ],
       "idPrefixes": [
-        "mg_"
+        "mg_",
+        "pc_"
       ]
     },
     {
@@ -66,7 +68,8 @@
         "tt8021786",
         "tt8021794",
         "tt8021842",
-        "tt9287342"
+        "tt9287342",
+        "pc_"
       ]
     }
   ],
@@ -1345,6 +1348,54 @@
       "type": "series",
       "id": "hn-one-offs",
       "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-silent",
+      "name": "Silent Era",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-abstract",
+      "name": "Abstract & Animated",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-structural",
+      "name": "Structural",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-dreams",
+      "name": "Dreams & Surrealism",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-underground",
+      "name": "Underground",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-japan",
+      "name": "Japan",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-deren",
+      "name": "Maya Deren",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-brakhage",
+      "name": "Stan Brakhage",
       "showInHome": false
     }
   ],
