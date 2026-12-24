@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.24.0",
+  "version": "1.25.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -267,6 +267,18 @@
       "type": "series",
       "id": "fh-evil-dead",
       "name": "Evil Dead",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-exorcist",
+      "name": "The Exorcist",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-omen",
+      "name": "The Omen",
       "showInHome": false
     },
     {
