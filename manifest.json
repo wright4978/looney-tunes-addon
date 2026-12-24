@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.23.0",
+  "version": "1.24.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -12,6 +12,27 @@
       ],
       "idPrefixes": [
         "mg_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "tt0070756",
+        "tt0095230",
+        "tt0099498",
+        "tt0152721",
+        "tt0169183",
+        "tt0198346",
+        "tt0264388",
+        "tt0294880",
+        "tt0349804",
+        "tt0360714",
+        "tt12222074",
+        "tt2185022",
+        "tt7620554"
       ]
     }
   ],
@@ -1158,6 +1179,12 @@
       "type": "series",
       "id": "fm-fulci-about",
       "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "yob-movies",
+      "name": "Movies",
       "showInHome": false
     }
   ],
