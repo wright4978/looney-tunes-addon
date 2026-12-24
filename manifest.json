@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -177,105 +177,9 @@
       "showInHome": false
     },
     {
-      "type": "series",
-      "id": "fm-lynch-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-lynch-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-lynch-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-lynch-music",
-      "name": "Music",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-lynch-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
       "type": "movie",
       "id": "crc-collection",
       "name": "Criterion Collection",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-akerman-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-akerman-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-akerman-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-wenders-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-wenders-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-wenders-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fellini-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fellini-other",
-      "name": "Shorts & Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-varda-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-varda-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-varda-shorts",
-      "name": "Shorts",
       "showInHome": false
     },
     {
@@ -324,30 +228,6 @@
       "type": "movie",
       "id": "sh-paramount",
       "name": "Paramount",
-      "showInHome": false
-    },
-    {
-      "type": "movie",
-      "id": "fm-bergman",
-      "name": "Ingmar Bergman",
-      "showInHome": false
-    },
-    {
-      "type": "movie",
-      "id": "fm-welles",
-      "name": "Orson Welles",
-      "showInHome": false
-    },
-    {
-      "type": "movie",
-      "id": "fm-edwood",
-      "name": "Ed Wood",
-      "showInHome": false
-    },
-    {
-      "type": "movie",
-      "id": "fm-pasolini",
-      "name": "Pier Paolo Pasolini",
       "showInHome": false
     },
     {
@@ -808,6 +688,294 @@
     },
     {
       "type": "series",
+      "id": "fm-bergman-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-music",
+      "name": "Music",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
       "id": "fm-waters-films",
       "name": "Films",
       "showInHome": false
@@ -820,32 +988,38 @@
     },
     {
       "type": "series",
-      "id": "fm-waters-docs",
-      "name": "Documentaries",
+      "id": "fm-waters-extras",
+      "name": "Extras",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "fm-gordon-films",
+      "id": "fm-waters-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-films",
       "name": "Films",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "fm-gordon-tv",
-      "name": "TV",
+      "id": "fm-argento-tv",
+      "name": "Television",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "fm-gordon-shorts",
-      "name": "Shorts",
+      "id": "fm-argento-extras",
+      "name": "Extras",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "fm-gordon-docs",
-      "name": "Documentaries",
+      "id": "fm-argento-about",
+      "name": "About",
       "showInHome": false
     },
     {
@@ -868,74 +1042,8 @@
     },
     {
       "type": "series",
-      "id": "fm-bava-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-bava-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-bava-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-bava-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-argento-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-argento-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-argento-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-argento-docs",
-      "name": "Documentaries",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fulci-films",
-      "name": "Films",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fulci-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fulci-shorts",
-      "name": "Shorts",
-      "showInHome": false
-    },
-    {
-      "type": "series",
-      "id": "fm-fulci-docs",
-      "name": "Documentaries",
+      "id": "fm-meyer-about",
+      "name": "About",
       "showInHome": false
     },
     {
@@ -952,20 +1060,104 @@
     },
     {
       "type": "series",
-      "id": "fm-marins-tv",
-      "name": "TV",
-      "showInHome": false
-    },
-    {
-      "type": "series",
       "id": "fm-marins-shorts",
       "name": "Shorts",
       "showInHome": false
     },
     {
       "type": "series",
+      "id": "fm-marins-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
       "id": "fm-marins-docs",
       "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-about",
+      "name": "About",
       "showInHome": false
     }
   ],
