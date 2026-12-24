@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.21.0",
+  "version": "1.22.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -804,6 +804,168 @@
       "type": "series",
       "id": "fh-a-quiet-place",
       "name": "A Quiet Place",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-coffinjoe",
+      "name": "Coffin Joe",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-tv",
+      "name": "TV",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-docs",
+      "name": "Documentaries",
       "showInHome": false
     }
   ],
