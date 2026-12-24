@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.26.0",
+  "version": "1.27.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1231,6 +1231,120 @@
       "type": "series",
       "id": "yob-movies",
       "name": "Movies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-dracula",
+      "name": "Dracula",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-nosferatu",
+      "name": "Nosferatu",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-blacula",
+      "name": "Blacula",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-count-yorga",
+      "name": "Count Yorga",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-salems-lot",
+      "name": "Salem's Lot",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-fright-night",
+      "name": "Fright Night",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-the-lost-boys",
+      "name": "The Lost Boys",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-from-dusk-till-dawn",
+      "name": "From Dusk Till Dawn",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-blade",
+      "name": "Blade",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-underworld",
+      "name": "Underworld",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-30-days-of-night",
+      "name": "30 Days of Night",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-vampires",
+      "name": "John Carpenter's Vampires",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-slashers-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-demons-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-killer-toys-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-creatures-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-zombies-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "hn-one-offs",
+      "name": "One-Offs",
       "showInHome": false
     }
   ],
