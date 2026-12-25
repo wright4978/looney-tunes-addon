@@ -25,6 +25,22 @@
    "background": "https://images.metahub.space/background/medium/tt0202627/img"
   },
   {
+   "id": "tt0100991",
+   "type": "movie",
+   "name": "Hiruko the Goblin",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0100991.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0100991/img"
+  },
+  {
+   "id": "tt0282936",
+   "type": "movie",
+   "name": "Sakuya: Slayer of Demons",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0282936.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0282936/img"
+  },
+  {
    "id": "tt0425661",
    "type": "movie",
    "name": "The Great Yokai War",
@@ -33,12 +49,44 @@
    "background": "https://images.metahub.space/background/medium/tt0425661/img"
   },
   {
+   "id": "tt0879812",
+   "type": "movie",
+   "name": "Kitaro",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0879812.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0879812/img"
+  },
+  {
+   "id": "tt0780503",
+   "type": "movie",
+   "name": "Dororo",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt0780503.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0780503/img"
+  },
+  {
+   "id": "tt1169147",
+   "type": "movie",
+   "name": "Kitaro and the Millennium Curse",
+   "releaseInfo": "2008",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt1169147.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1169147/img"
+  },
+  {
    "id": "tt13967368",
    "type": "movie",
    "name": "The Great Yokai War: Guardians",
    "releaseInfo": "2021",
    "poster": "https://wright4978.github.io/poster-frames/fh/tt13967368.jpg",
    "background": "https://images.metahub.space/background/medium/tt13967368/img"
+  },
+  {
+   "id": "tt16270512",
+   "type": "movie",
+   "name": "Birth of Kitaro: The Mystery of GeGeGe",
+   "releaseInfo": "2023",
+   "poster": "https://wright4978.github.io/poster-frames/kj/tt16270512.jpg",
+   "background": "https://images.metahub.space/background/medium/tt16270512/img"
   }
  ]
 }
