@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.28.0",
+  "version": "1.29.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -680,14 +680,14 @@
     },
     {
       "type": "series",
-      "id": "sg-post-apocalyptic-movies",
-      "name": "Movies",
+      "id": "sg-post-apocalyptic-mad-max",
+      "name": "Mad Max",
       "showInHome": false
     },
     {
       "type": "series",
-      "id": "sg-post-apocalyptic-television",
-      "name": "Television",
+      "id": "sg-post-apocalyptic-movies",
+      "name": "One-Offs",
       "showInHome": false
     },
     {
@@ -718,6 +718,12 @@
       "type": "series",
       "id": "wh-mexican-horror",
       "name": "Mexican Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-lucha-horror",
+      "name": "Lucha Horror",
       "showInHome": false
     },
     {
