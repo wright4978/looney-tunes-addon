@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.31.0",
+  "version": "1.32.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1370,6 +1370,72 @@
     },
     {
       "type": "series",
+      "id": "al-alien",
+      "name": "Alien",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-predator",
+      "name": "Predator",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-thing",
+      "name": "The Thing",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-snatchers",
+      "name": "Body Snatchers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-wotw",
+      "name": "War of the Worlds",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-species",
+      "name": "Species",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-xfiles",
+      "name": "The X-Files",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-v",
+      "name": "V",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-mib",
+      "name": "Men in Black",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-classics",
+      "name": "'50s & '60s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-oneoffs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
       "id": "pc-silent",
       "name": "Silent Era",
       "showInHome": false
@@ -1491,13 +1557,13 @@
     {
       "type": "series",
       "id": "cm-ac-tv",
-      "name": "Television",
+      "name": "TV & Shorts",
       "showInHome": false
     },
     {
       "type": "series",
       "id": "cm-ac-about",
-      "name": "Extras",
+      "name": "About",
       "showInHome": false
     }
   ],
