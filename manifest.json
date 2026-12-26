@@ -1,1 +1,1916 @@
-{"id": "com.mikewright.looneytunes.titlecards", "version": "1.36.0", "name": "Mike's Animation Catalogs", "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.", "resources": ["catalog", {"name": "meta", "types": ["series", "movie"], "idPrefixes": ["mg_", "pc_"]}, {"name": "stream", "types": ["movie"], "idPrefixes": ["tmdb:1711777", "tt0060984", "tt0065794", "tt0070756", "tt0095230", "tt0099498", "tt0152721", "tt0169183", "tt0193716", "tt0198346", "tt0264388", "tt0294880", "tt0306714", "tt0349804", "tt0360714", "tt12222074", "tt12362474", "tt12409496", "tt12530266", "tt12669976", "tt12755542", "tt12837712", "tt12930120", "tt13785424", "tt2073510", "tt2185022", "tt2481878", "tt2816036", "tt28452683", "tt32612911", "tt3367188", "tt3539476", "tt6039802", "tt6892972", "tt6953854", "tt7305190", "tt7620554", "tt8021348", "tt8021436", "tt8021558", "tt8021642", "tt8021710", "tt8021748", "tt8021786", "tt8021794", "tt8021842", "tt9287342", "pc_"]}], "types": ["movie", "series"], "catalogs": [{"type": "movie", "id": "lt-harman-ising-1930-1933", "name": "Harman–Ising | 1930–1933", "showInHome": false}, {"type": "movie", "id": "lt-early-schlesinger-1933-1936", "name": "Early Schlesinger | 1933–1937", "showInHome": false}, {"type": "movie", "id": "lt-friz-freleng-1933-1965", "name": "Friz Freleng | 1933–1965", "showInHome": false}, {"type": "movie", "id": "lt-tex-avery-1935-1941", "name": "Tex Avery | 1935–1941", "showInHome": false}, {"type": "movie", "id": "lt-frank-tashlin-1936-1946", "name": "Frank Tashlin | 1936–1946", "showInHome": false}, {"type": "movie", "id": "lt-bob-clampett-1937-1947", "name": "Bob Clampett | 1937–1947", "showInHome": false}, {"type": "movie", "id": "lt-chuck-jones-1938-1965", "name": "Chuck Jones | 1938–1965", "showInHome": false}, {"type": "movie", "id": "lt-hardaway-dalton-1934-1940", "name": "Hardaway & Dalton | 1934–1940", "showInHome": false}, {"type": "movie", "id": "lt-norman-mccabe-1941-1943", "name": "Norman McCabe | 1941–1943", "showInHome": false}, {"type": "movie", "id": "lt-arthur-davis-1946-1962", "name": "Arthur Davis | 1946–1962", "showInHome": false}, {"type": "movie", "id": "lt-robert-mckimson-1945-1969", "name": "Robert McKimson | 1945–1969", "showInHome": false}, {"type": "movie", "id": "lt-depatie-freleng-1964-1967", "name": "DePatie–Freleng | 1964–1967", "showInHome": false}, {"type": "movie", "id": "lt-seven-arts-1967-1969", "name": "Seven Arts | 1967–1969", "showInHome": false}, {"type": "movie", "id": "lt-private-snafu-blooper-reel-1938-1946", "name": "Wartime & Government Shorts | 1938–1957", "showInHome": false}, {"type": "series", "id": "mtv-beavis", "name": "Beavis and Butt-Head", "showInHome": false}, {"type": "series", "id": "mtv-daria", "name": "Daria", "showInHome": false}, {"type": "series", "id": "mtv-anthologies", "name": "Anthologies", "showInHome": false}, {"type": "series", "id": "mtv-standalone", "name": "Standalone Series", "showInHome": false}, {"type": "series", "id": "mg-simpsons", "name": "The Simpsons", "showInHome": false}, {"type": "series", "id": "mg-futurama", "name": "Futurama", "showInHome": false}, {"type": "series", "id": "mg-disenchantment", "name": "Disenchantment", "showInHome": false}, {"type": "series", "id": "as-animated", "name": "Animated", "showInHome": false}, {"type": "series", "id": "as-live-action", "name": "Live Action", "showInHome": false}, {"type": "series", "id": "as-tim-eric", "name": "Tim & Eric", "showInHome": false}, {"type": "series", "id": "as-action", "name": "Action", "showInHome": false}, {"type": "series", "id": "as-syndicated", "name": "Syndicated", "showInHome": false}, {"type": "movie", "id": "crc-collection", "name": "Criterion Collection", "showInHome": false}, {"type": "movie", "id": "sh-universal", "name": "Universal", "showInHome": false}, {"type": "movie", "id": "sh-hammer", "name": "Hammer", "showInHome": false}, {"type": "movie", "id": "sh-amicus", "name": "Amicus", "showInHome": false}, {"type": "movie", "id": "sh-prc", "name": "Poverty Row", "showInHome": false}, {"type": "movie", "id": "sh-toho", "name": "Toho", "showInHome": false}, {"type": "movie", "id": "sh-shaw", "name": "Shaw Brothers", "showInHome": false}, {"type": "movie", "id": "sh-columbia", "name": "Columbia", "showInHome": false}, {"type": "movie", "id": "sh-paramount", "name": "Paramount", "showInHome": false}, {"type": "series", "id": "fh-friday-the-13th", "name": "Friday the 13th", "showInHome": false}, {"type": "series", "id": "fh-a-nightmare-on-elm-street", "name": "A Nightmare on Elm Street", "showInHome": false}, {"type": "series", "id": "fh-evil-dead", "name": "Evil Dead", "showInHome": false}, {"type": "series", "id": "fh-the-exorcist", "name": "The Exorcist", "showInHome": false}, {"type": "series", "id": "fh-the-omen", "name": "The Omen", "showInHome": false}, {"type": "series", "id": "fh-halloween", "name": "Halloween", "showInHome": false}, {"type": "series", "id": "fh-the-texas-chain-saw-massacre", "name": "The Texas Chain Saw Massacre", "showInHome": false}, {"type": "series", "id": "fh-sleepaway-camp", "name": "Sleepaway Camp", "showInHome": false}, {"type": "series", "id": "fh-maniac-cop", "name": "Maniac Cop", "showInHome": false}, {"type": "series", "id": "fh-psycho", "name": "Psycho", "showInHome": false}, {"type": "series", "id": "fh-witchboard", "name": "Witchboard", "showInHome": false}, {"type": "series", "id": "fh-warlock", "name": "Warlock", "showInHome": false}, {"type": "series", "id": "fh-wishmaster", "name": "Wishmaster", "showInHome": false}, {"type": "series", "id": "fh-the-prophecy", "name": "The Prophecy", "showInHome": false}, {"type": "series", "id": "fh-puppet-master", "name": "Puppet Master", "showInHome": false}, {"type": "series", "id": "fh-demonic-toys", "name": "Demonic Toys", "showInHome": false}, {"type": "series", "id": "fh-childs-play", "name": "Child's Play", "showInHome": false}, {"type": "series", "id": "fh-critters", "name": "Critters", "showInHome": false}, {"type": "series", "id": "fh-ghoulies", "name": "Ghoulies", "showInHome": false}, {"type": "series", "id": "fh-pumpkinhead", "name": "Pumpkinhead", "showInHome": false}, {"type": "series", "id": "fh-leprechaun", "name": "Leprechaun", "showInHome": false}, {"type": "series", "id": "fh-tremors", "name": "Tremors", "showInHome": false}, {"type": "series", "id": "fh-c-h-u-d", "name": "C.H.U.D.", "showInHome": false}, {"type": "series", "id": "fh-the-howling", "name": "The Howling", "showInHome": false}, {"type": "series", "id": "fh-basket-case", "name": "Basket Case", "showInHome": false}, {"type": "series", "id": "fh-re-animator", "name": "Re-Animator", "showInHome": false}, {"type": "series", "id": "fh-return-of-the-living-dead", "name": "Return of the Living Dead", "showInHome": false}, {"type": "series", "id": "fh-the-toxic-avenger", "name": "The Toxic Avenger", "showInHome": false}, {"type": "series", "id": "fh-romeros-dead", "name": "Romero's Dead", "showInHome": false}, {"type": "series", "id": "fh-scream", "name": "Scream", "showInHome": false}, {"type": "series", "id": "fh-saw", "name": "Saw", "showInHome": false}, {"type": "series", "id": "fh-final-destination", "name": "Final Destination", "showInHome": false}, {"type": "series", "id": "fh-i-know-what-you-did-last-summer", "name": "I Know What You Did Last Summer", "showInHome": false}, {"type": "series", "id": "fh-the-conjuring-universe", "name": "The Conjuring Universe", "showInHome": false}, {"type": "series", "id": "fh-the-blackwell-ghost", "name": "The Blackwell Ghost", "showInHome": false}, {"type": "series", "id": "fh-paranormal-activity", "name": "Paranormal Activity", "showInHome": false}, {"type": "series", "id": "fh-insidious", "name": "Insidious", "showInHome": false}, {"type": "series", "id": "fh-sinister", "name": "Sinister", "showInHome": false}, {"type": "series", "id": "fh-v-h-s", "name": "V/H/S", "showInHome": false}, {"type": "series", "id": "fh-phantasm", "name": "Phantasm", "showInHome": false}, {"type": "series", "id": "fh-hellraiser", "name": "Hellraiser", "showInHome": false}, {"type": "series", "id": "fh-night-of-the-demons", "name": "Night of the Demons", "showInHome": false}, {"type": "series", "id": "fh-the-gate", "name": "The Gate", "showInHome": false}, {"type": "series", "id": "fh-subspecies", "name": "Subspecies", "showInHome": false}, {"type": "series", "id": "fh-waxwork", "name": "Waxwork", "showInHome": false}, {"type": "series", "id": "fh-yokai-monsters", "name": "Yokai Monsters", "showInHome": false}, {"type": "series", "id": "kj-godzilla", "name": "Godzilla", "showInHome": false}, {"type": "series", "id": "kj-gamera", "name": "Gamera", "showInHome": false}, {"type": "series", "id": "kj-mothra", "name": "Mothra", "showInHome": false}, {"type": "series", "id": "kj-king-kong", "name": "King Kong", "showInHome": false}, {"type": "series", "id": "kj-daimajin", "name": "Daimajin", "showInHome": false}, {"type": "series", "id": "kj-other-kaiju", "name": "Other Kaiju", "showInHome": false}, {"type": "series", "id": "kj-ultraman", "name": "Ultraman", "showInHome": false}, {"type": "series", "id": "sg-eco-movies", "name": "Movies", "showInHome": false}, {"type": "series", "id": "sg-eco-bugs", "name": "Bugs & Spiders", "showInHome": false}, {"type": "series", "id": "sg-eco-reptiles", "name": "Reptiles & Amphibians", "showInHome": false}, {"type": "series", "id": "sg-eco-sea", "name": "Sea Creatures", "showInHome": false}, {"type": "series", "id": "sg-eco-mammals", "name": "Mammals", "showInHome": false}, {"type": "series", "id": "sg-eco-nature", "name": "Birds, Plants & Nature's Revenge", "showInHome": false}, {"type": "series", "id": "sg-holiday-christmas", "name": "Christmas", "showInHome": false}, {"type": "series", "id": "sg-holiday-halloween", "name": "Halloween", "showInHome": false}, {"type": "series", "id": "sg-holiday-thanksgiving", "name": "Thanksgiving", "showInHome": false}, {"type": "series", "id": "sg-holiday-valentines", "name": "Valentine's", "showInHome": false}, {"type": "series", "id": "sg-holiday-new-years", "name": "New Year's", "showInHome": false}, {"type": "series", "id": "sg-holiday-other-holidays", "name": "Other Holidays", "showInHome": false}, {"type": "series", "id": "sg-anthology-movies", "name": "Movies", "showInHome": false}, {"type": "series", "id": "sg-anthology-television", "name": "Television", "showInHome": false}, {"type": "series", "id": "sg-folk-movies", "name": "Movies", "showInHome": false}, {"type": "series", "id": "sg-folk-television", "name": "Television", "showInHome": false}, {"type": "series", "id": "sg-folk-documentaries", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "sg-post-apocalyptic-mad-max", "name": "Mad Max", "showInHome": false}, {"type": "series", "id": "sg-post-apocalyptic-movies", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "wh-giallo", "name": "Giallo", "showInHome": false}, {"type": "series", "id": "wh-ozploitation", "name": "Ozploitation", "showInHome": false}, {"type": "series", "id": "wh-j-horror", "name": "J-Horror", "showInHome": false}, {"type": "series", "id": "wh-k-horror", "name": "K-Horror", "showInHome": false}, {"type": "series", "id": "wh-mexican-horror", "name": "Mexican Horror", "showInHome": false}, {"type": "series", "id": "wh-lucha-horror", "name": "Lucha Horror", "showInHome": false}, {"type": "series", "id": "wh-spanish-horror", "name": "Spanish Horror", "showInHome": false}, {"type": "series", "id": "wh-hong-kong-horror", "name": "Hong Kong Horror", "showInHome": false}, {"type": "series", "id": "wh-category-iii", "name": "Category III", "showInHome": false}, {"type": "series", "id": "wh-new-french-extremity", "name": "New French Extremity", "showInHome": false}, {"type": "series", "id": "fh-28-days-later", "name": "28 Days Later", "showInHome": false}, {"type": "series", "id": "fh-a-quiet-place", "name": "A Quiet Place", "showInHome": false}, {"type": "series", "id": "fm-bergman-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-bergman-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-bergman-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-bergman-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-bergman-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-bergman-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-welles-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-welles-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-welles-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-welles-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-welles-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-welles-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-edwood-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-edwood-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-edwood-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-edwood-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-pasolini-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-pasolini-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-pasolini-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-pasolini-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-pasolini-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-akerman-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-akerman-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-akerman-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-akerman-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-akerman-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-akerman-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-wenders-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-wenders-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-wenders-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-wenders-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-wenders-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-fellini-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-fellini-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-fellini-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-fellini-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-varda-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-varda-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-varda-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-varda-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-varda-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-varda-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-lynch-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-lynch-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-lynch-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-lynch-music", "name": "Music", "showInHome": false}, {"type": "series", "id": "fm-lynch-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-lynch-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-waters-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-waters-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-waters-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-waters-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-argento-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-argento-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-argento-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-argento-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-meyer-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-meyer-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-meyer-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-meyer-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-marins-coffinjoe", "name": "Coffin Joe", "showInHome": false}, {"type": "series", "id": "fm-marins-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-marins-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-marins-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-marins-docs", "name": "Documentaries", "showInHome": false}, {"type": "series", "id": "fm-marins-extras", "name": "Extras", "showInHome": false}, {"type": "series", "id": "fm-marins-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-gordon-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-gordon-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-gordon-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-gordon-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-bava-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-bava-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-bava-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-bava-about", "name": "About", "showInHome": false}, {"type": "series", "id": "fm-fulci-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "fm-fulci-shorts", "name": "Shorts", "showInHome": false}, {"type": "series", "id": "fm-fulci-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "fm-fulci-about", "name": "About", "showInHome": false}, {"type": "series", "id": "yob-movies", "name": "Movies", "showInHome": false}, {"type": "series", "id": "yob-tommy-wiseau", "name": "Tommy Wiseau", "showInHome": false}, {"type": "series", "id": "yob-neil-breen", "name": "Neil Breen", "showInHome": false}, {"type": "series", "id": "vp-dracula", "name": "Dracula", "showInHome": false}, {"type": "series", "id": "vp-nosferatu", "name": "Nosferatu", "showInHome": false}, {"type": "series", "id": "vp-blacula", "name": "Blacula", "showInHome": false}, {"type": "series", "id": "vp-count-yorga", "name": "Count Yorga", "showInHome": false}, {"type": "series", "id": "vp-salems-lot", "name": "Salem's Lot", "showInHome": false}, {"type": "series", "id": "vp-fright-night", "name": "Fright Night", "showInHome": false}, {"type": "series", "id": "vp-the-lost-boys", "name": "The Lost Boys", "showInHome": false}, {"type": "series", "id": "vp-from-dusk-till-dawn", "name": "From Dusk Till Dawn", "showInHome": false}, {"type": "series", "id": "vp-blade", "name": "Blade", "showInHome": false}, {"type": "series", "id": "vp-underworld", "name": "Underworld", "showInHome": false}, {"type": "series", "id": "vp-30-days-of-night", "name": "30 Days of Night", "showInHome": false}, {"type": "series", "id": "vp-vampires", "name": "John Carpenter's Vampires", "showInHome": false}, {"type": "series", "id": "vp-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "fh-slashers-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "fh-demons-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "fh-killer-toys-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "fh-creatures-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "fh-zombies-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "hn-one-offs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "al-alien", "name": "Alien", "showInHome": false}, {"type": "series", "id": "al-predator", "name": "Predator", "showInHome": false}, {"type": "series", "id": "al-thing", "name": "The Thing", "showInHome": false}, {"type": "series", "id": "al-snatchers", "name": "Body Snatchers", "showInHome": false}, {"type": "series", "id": "al-wotw", "name": "War of the Worlds", "showInHome": false}, {"type": "series", "id": "al-species", "name": "Species", "showInHome": false}, {"type": "series", "id": "al-xfiles", "name": "The X-Files", "showInHome": false}, {"type": "series", "id": "al-v", "name": "V", "showInHome": false}, {"type": "series", "id": "al-mib", "name": "Men in Black", "showInHome": false}, {"type": "series", "id": "al-classics", "name": "'50s & '60s", "showInHome": false}, {"type": "series", "id": "al-oneoffs", "name": "One-Offs", "showInHome": false}, {"type": "series", "id": "pc-silent", "name": "Silent Era", "showInHome": false}, {"type": "series", "id": "pc-abstract", "name": "Abstract & Animated", "showInHome": false}, {"type": "series", "id": "pc-structural", "name": "Structural", "showInHome": false}, {"type": "series", "id": "pc-dreams", "name": "Dreams & Surrealism", "showInHome": false}, {"type": "series", "id": "pc-underground", "name": "Underground", "showInHome": false}, {"type": "series", "id": "pc-japan", "name": "Japan", "showInHome": false}, {"type": "series", "id": "pc-deren", "name": "Maya Deren", "showInHome": false}, {"type": "series", "id": "pc-brakhage", "name": "Stan Brakhage", "showInHome": false}, {"type": "series", "id": "cm-st-curly", "name": "Curly Shorts", "showInHome": false}, {"type": "series", "id": "cm-st-shemp", "name": "Shemp Shorts", "showInHome": false}, {"type": "series", "id": "cm-st-joe", "name": "Joe Besser Shorts", "showInHome": false}, {"type": "series", "id": "cm-st-features", "name": "Features", "showInHome": false}, {"type": "series", "id": "cm-st-healy", "name": "Ted Healy Years", "showInHome": false}, {"type": "series", "id": "cm-st-tv", "name": "Television", "showInHome": false}, {"type": "series", "id": "cm-st-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-mx-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "cm-mx-solo", "name": "Solo Films", "showInHome": false}, {"type": "series", "id": "cm-mx-tv", "name": "TV & Shorts", "showInHome": false}, {"type": "series", "id": "cm-mx-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-ac-films", "name": "Films", "showInHome": false}, {"type": "series", "id": "cm-ac-tv", "name": "TV & Shorts", "showInHome": false}, {"type": "series", "id": "cm-ac-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-jl-martin", "name": "Martin & Lewis", "showInHome": false}, {"type": "series", "id": "cm-jl-films", "name": "Solo Films", "showInHome": false}, {"type": "series", "id": "cm-jl-tv", "name": "TV & Shorts", "showInHome": false}, {"type": "series", "id": "cm-jl-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-cc-features", "name": "Features", "showInHome": false}, {"type": "series", "id": "cm-cc-first", "name": "First National Shorts", "showInHome": false}, {"type": "series", "id": "cm-cc-mutual", "name": "Mutual Shorts", "showInHome": false}, {"type": "series", "id": "cm-cc-essanay", "name": "Essanay Shorts", "showInHome": false}, {"type": "series", "id": "cm-cc-keystone", "name": "Keystone Shorts", "showInHome": false}, {"type": "series", "id": "cm-cc-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-bk-silents", "name": "Silent Features", "showInHome": false}, {"type": "series", "id": "cm-bk-shorts", "name": "Silent Shorts", "showInHome": false}, {"type": "series", "id": "cm-bk-arbuckle", "name": "With Fatty Arbuckle", "showInHome": false}, {"type": "series", "id": "cm-bk-talkies", "name": "Talkies", "showInHome": false}, {"type": "series", "id": "cm-bk-sound", "name": "Sound Shorts", "showInHome": false}, {"type": "series", "id": "cm-bk-later", "name": "Later Work", "showInHome": false}, {"type": "series", "id": "cm-bk-about", "name": "About", "showInHome": false}, {"type": "series", "id": "cm-hl-features", "name": "Features", "showInHome": false}, {"type": "series", "id": "cm-hl-two", "name": "Two-Reelers", "showInHome": false}, {"type": "series", "id": "cm-hl-one", "name": "One-Reelers", "showInHome": false}, {"type": "series", "id": "cm-hl-luke", "name": "Lonesome Luke", "showInHome": false}, {"type": "series", "id": "cm-hl-early", "name": "Early Bit Parts", "showInHome": false}, {"type": "series", "id": "cm-hl-about", "name": "About", "showInHome": false}, {"type": "movie", "id": "dis-s-silent", "name": "Silent Era | 1921–1928", "showInHome": false}, {"type": "movie", "id": "dis-s-mickey", "name": "Mickey Mouse", "showInHome": false}, {"type": "movie", "id": "dis-s-silly", "name": "Silly Symphonies", "showInHome": false}, {"type": "movie", "id": "dis-s-donald", "name": "Donald Duck", "showInHome": false}, {"type": "movie", "id": "dis-s-goofy", "name": "Goofy", "showInHome": false}, {"type": "movie", "id": "dis-s-pluto", "name": "Pluto", "showInHome": false}, {"type": "movie", "id": "dis-s-chip", "name": "Chip 'n' Dale, Figaro & Humphrey", "showInHome": false}, {"type": "movie", "id": "dis-s-war", "name": "Wartime & Educational", "showInHome": false}, {"type": "movie", "id": "dis-s-one", "name": "One-Offs & Specials", "showInHome": false}, {"type": "movie", "id": "dis-s-modern", "name": "Modern Shorts | 1981–Now", "showInHome": false}, {"type": "movie", "id": "dis-s-about", "name": "About", "showInHome": false}, {"type": "movie", "id": "dis-m-ga", "name": "Golden Age | 1937–1942", "showInHome": false}, {"type": "movie", "id": "dis-m-wt", "name": "Wartime | 1943–1949", "showInHome": false}, {"type": "movie", "id": "dis-m-si", "name": "Silver Age | 1950–1967", "showInHome": false}, {"type": "movie", "id": "dis-m-br", "name": "Bronze Age | 1970–1988", "showInHome": false}, {"type": "movie", "id": "dis-m-re", "name": "Renaissance | 1989–1999", "showInHome": false}, {"type": "movie", "id": "dis-m-oo", "name": "2000s | 2000–2008", "showInHome": false}, {"type": "movie", "id": "dis-m-rv", "name": "Revival | 2009–Now", "showInHome": false}, {"type": "movie", "id": "dis-m-pa", "name": "Part-Animated", "showInHome": false}, {"type": "movie", "id": "dis-m-about", "name": "About", "showInHome": false}], "behaviorHints": {"configurable": false}}
+{
+  "id": "com.mikewright.looneytunes.titlecards",
+  "version": "1.37.0",
+  "name": "Mike's Animation Catalogs",
+  "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "series",
+        "movie"
+      ],
+      "idPrefixes": [
+        "mg_",
+        "pc_",
+        "sk_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "tmdb:1711777",
+        "tt0060984",
+        "tt0065794",
+        "tt0070756",
+        "tt0095230",
+        "tt0099498",
+        "tt0152721",
+        "tt0169183",
+        "tt0193716",
+        "tt0198346",
+        "tt0264388",
+        "tt0294880",
+        "tt0306714",
+        "tt0349804",
+        "tt0360714",
+        "tt12222074",
+        "tt12362474",
+        "tt12409496",
+        "tt12530266",
+        "tt12669976",
+        "tt12755542",
+        "tt12837712",
+        "tt12930120",
+        "tt13785424",
+        "tt2073510",
+        "tt2185022",
+        "tt2481878",
+        "tt2816036",
+        "tt28452683",
+        "tt32612911",
+        "tt3367188",
+        "tt3539476",
+        "tt6039802",
+        "tt6892972",
+        "tt6953854",
+        "tt7305190",
+        "tt7620554",
+        "tt8021348",
+        "tt8021436",
+        "tt8021558",
+        "tt8021642",
+        "tt8021710",
+        "tt8021748",
+        "tt8021786",
+        "tt8021794",
+        "tt8021842",
+        "tt9287342",
+        "pc_",
+        "sk_",
+        "tt0112558",
+        "tt0352297",
+        "tt0086534",
+        "tt35710509",
+        "tt0487172",
+        "tt0414213",
+        "tt0414215",
+        "tt8001310",
+        "tt0286168",
+        "tt31031044",
+        "tt0376494",
+        "tt32114212",
+        "tt0404220",
+        "tt0421579",
+        "tt0461007",
+        "tt0893384",
+        "tt1649986",
+        "tt4177986",
+        "tt35962820",
+        "tt1825885",
+        "tt35327225",
+        "tt8119544",
+        "tt8559862",
+        "tt8702958",
+        "tt7512980",
+        "tt7481318",
+        "tt10263936",
+        "tt10619448",
+        "tt33728437",
+        "tt36164408",
+        "tt28477451",
+        "tt32096073",
+        "tt34772932",
+        "tt28178805",
+        "tt14719776"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "lt-harman-ising-1930-1933",
+      "name": "Harman–Ising | 1930–1933",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-early-schlesinger-1933-1936",
+      "name": "Early Schlesinger | 1933–1937",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-friz-freleng-1933-1965",
+      "name": "Friz Freleng | 1933–1965",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-tex-avery-1935-1941",
+      "name": "Tex Avery | 1935–1941",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-frank-tashlin-1936-1946",
+      "name": "Frank Tashlin | 1936–1946",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-bob-clampett-1937-1947",
+      "name": "Bob Clampett | 1937–1947",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-chuck-jones-1938-1965",
+      "name": "Chuck Jones | 1938–1965",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-hardaway-dalton-1934-1940",
+      "name": "Hardaway & Dalton | 1934–1940",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-norman-mccabe-1941-1943",
+      "name": "Norman McCabe | 1941–1943",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-arthur-davis-1946-1962",
+      "name": "Arthur Davis | 1946–1962",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-robert-mckimson-1945-1969",
+      "name": "Robert McKimson | 1945–1969",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-depatie-freleng-1964-1967",
+      "name": "DePatie–Freleng | 1964–1967",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-seven-arts-1967-1969",
+      "name": "Seven Arts | 1967–1969",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "lt-private-snafu-blooper-reel-1938-1946",
+      "name": "Wartime & Government Shorts | 1938–1957",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-beavis",
+      "name": "Beavis and Butt-Head",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-daria",
+      "name": "Daria",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-anthologies",
+      "name": "Anthologies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mtv-standalone",
+      "name": "Standalone Series",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-simpsons",
+      "name": "The Simpsons",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-futurama",
+      "name": "Futurama",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "mg-disenchantment",
+      "name": "Disenchantment",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-animated",
+      "name": "Animated",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-live-action",
+      "name": "Live Action",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-tim-eric",
+      "name": "Tim & Eric",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-action",
+      "name": "Action",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "as-syndicated",
+      "name": "Syndicated",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "crc-collection",
+      "name": "Criterion Collection",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-universal",
+      "name": "Universal",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-hammer",
+      "name": "Hammer",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-amicus",
+      "name": "Amicus",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-prc",
+      "name": "Poverty Row",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-toho",
+      "name": "Toho",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-shaw",
+      "name": "Shaw Brothers",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-columbia",
+      "name": "Columbia",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sh-paramount",
+      "name": "Paramount",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-friday-the-13th",
+      "name": "Friday the 13th",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-a-nightmare-on-elm-street",
+      "name": "A Nightmare on Elm Street",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-evil-dead",
+      "name": "Evil Dead",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-exorcist",
+      "name": "The Exorcist",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-omen",
+      "name": "The Omen",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-halloween",
+      "name": "Halloween",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-texas-chain-saw-massacre",
+      "name": "The Texas Chain Saw Massacre",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-sleepaway-camp",
+      "name": "Sleepaway Camp",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-maniac-cop",
+      "name": "Maniac Cop",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-psycho",
+      "name": "Psycho",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-witchboard",
+      "name": "Witchboard",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-warlock",
+      "name": "Warlock",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-wishmaster",
+      "name": "Wishmaster",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-prophecy",
+      "name": "The Prophecy",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-puppet-master",
+      "name": "Puppet Master",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-demonic-toys",
+      "name": "Demonic Toys",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-childs-play",
+      "name": "Child's Play",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-critters",
+      "name": "Critters",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-ghoulies",
+      "name": "Ghoulies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-pumpkinhead",
+      "name": "Pumpkinhead",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-leprechaun",
+      "name": "Leprechaun",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-tremors",
+      "name": "Tremors",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-c-h-u-d",
+      "name": "C.H.U.D.",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-howling",
+      "name": "The Howling",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-basket-case",
+      "name": "Basket Case",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-re-animator",
+      "name": "Re-Animator",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-return-of-the-living-dead",
+      "name": "Return of the Living Dead",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-toxic-avenger",
+      "name": "The Toxic Avenger",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-romeros-dead",
+      "name": "Romero's Dead",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-scream",
+      "name": "Scream",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-saw",
+      "name": "Saw",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-final-destination",
+      "name": "Final Destination",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-i-know-what-you-did-last-summer",
+      "name": "I Know What You Did Last Summer",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-conjuring-universe",
+      "name": "The Conjuring Universe",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-blackwell-ghost",
+      "name": "The Blackwell Ghost",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-paranormal-activity",
+      "name": "Paranormal Activity",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-insidious",
+      "name": "Insidious",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-sinister",
+      "name": "Sinister",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-v-h-s",
+      "name": "V/H/S",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-phantasm",
+      "name": "Phantasm",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-hellraiser",
+      "name": "Hellraiser",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-night-of-the-demons",
+      "name": "Night of the Demons",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-the-gate",
+      "name": "The Gate",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-subspecies",
+      "name": "Subspecies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-waxwork",
+      "name": "Waxwork",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-yokai-monsters",
+      "name": "Yokai Monsters",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-godzilla",
+      "name": "Godzilla",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-gamera",
+      "name": "Gamera",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-mothra",
+      "name": "Mothra",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-king-kong",
+      "name": "King Kong",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-daimajin",
+      "name": "Daimajin",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-other-kaiju",
+      "name": "Other Kaiju",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "kj-ultraman",
+      "name": "Ultraman",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-movies",
+      "name": "Movies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-bugs",
+      "name": "Bugs & Spiders",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-reptiles",
+      "name": "Reptiles & Amphibians",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-sea",
+      "name": "Sea Creatures",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-mammals",
+      "name": "Mammals",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-eco-nature",
+      "name": "Birds, Plants & Nature's Revenge",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-christmas",
+      "name": "Christmas",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-halloween",
+      "name": "Halloween",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-thanksgiving",
+      "name": "Thanksgiving",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-valentines",
+      "name": "Valentine's",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-new-years",
+      "name": "New Year's",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-holiday-other-holidays",
+      "name": "Other Holidays",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-movies",
+      "name": "Movies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-anthology-television",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-movies",
+      "name": "Movies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-television",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-folk-documentaries",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-mad-max",
+      "name": "Mad Max",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sg-post-apocalyptic-movies",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-giallo",
+      "name": "Giallo",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-ozploitation",
+      "name": "Ozploitation",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-j-horror",
+      "name": "J-Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-k-horror",
+      "name": "K-Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-mexican-horror",
+      "name": "Mexican Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-lucha-horror",
+      "name": "Lucha Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-spanish-horror",
+      "name": "Spanish Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-hong-kong-horror",
+      "name": "Hong Kong Horror",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-category-iii",
+      "name": "Category III",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "wh-new-french-extremity",
+      "name": "New French Extremity",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-28-days-later",
+      "name": "28 Days Later",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-a-quiet-place",
+      "name": "A Quiet Place",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bergman-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-welles-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-edwood-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-pasolini-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-akerman-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-wenders-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fellini-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-varda-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-music",
+      "name": "Music",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-lynch-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-waters-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-argento-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-meyer-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-coffinjoe",
+      "name": "Coffin Joe",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-docs",
+      "name": "Documentaries",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-extras",
+      "name": "Extras",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-marins-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-gordon-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-bava-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-shorts",
+      "name": "Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fm-fulci-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "yob-movies",
+      "name": "Movies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "yob-tommy-wiseau",
+      "name": "Tommy Wiseau",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "yob-neil-breen",
+      "name": "Neil Breen",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-dracula",
+      "name": "Dracula",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-nosferatu",
+      "name": "Nosferatu",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-blacula",
+      "name": "Blacula",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-count-yorga",
+      "name": "Count Yorga",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-salems-lot",
+      "name": "Salem's Lot",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-fright-night",
+      "name": "Fright Night",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-the-lost-boys",
+      "name": "The Lost Boys",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-from-dusk-till-dawn",
+      "name": "From Dusk Till Dawn",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-blade",
+      "name": "Blade",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-underworld",
+      "name": "Underworld",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-30-days-of-night",
+      "name": "30 Days of Night",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-vampires",
+      "name": "John Carpenter's Vampires",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "vp-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-slashers-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-demons-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-killer-toys-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-creatures-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "fh-zombies-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "hn-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-alien",
+      "name": "Alien",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-predator",
+      "name": "Predator",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-thing",
+      "name": "The Thing",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-snatchers",
+      "name": "Body Snatchers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-wotw",
+      "name": "War of the Worlds",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-species",
+      "name": "Species",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-xfiles",
+      "name": "The X-Files",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-v",
+      "name": "V",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-mib",
+      "name": "Men in Black",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-classics",
+      "name": "'50s & '60s",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "al-oneoffs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-silent",
+      "name": "Silent Era",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-abstract",
+      "name": "Abstract & Animated",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-structural",
+      "name": "Structural",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-dreams",
+      "name": "Dreams & Surrealism",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-underground",
+      "name": "Underground",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-japan",
+      "name": "Japan",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-deren",
+      "name": "Maya Deren",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "pc-brakhage",
+      "name": "Stan Brakhage",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-curly",
+      "name": "Curly Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-shemp",
+      "name": "Shemp Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-joe",
+      "name": "Joe Besser Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-healy",
+      "name": "Ted Healy Years",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-solo",
+      "name": "Solo Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-tv",
+      "name": "TV & Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-tv",
+      "name": "TV & Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-martin",
+      "name": "Martin & Lewis",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-films",
+      "name": "Solo Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-tv",
+      "name": "TV & Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-first",
+      "name": "First National Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-mutual",
+      "name": "Mutual Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-essanay",
+      "name": "Essanay Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-keystone",
+      "name": "Keystone Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-silents",
+      "name": "Silent Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-shorts",
+      "name": "Silent Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-arbuckle",
+      "name": "With Fatty Arbuckle",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-talkies",
+      "name": "Talkies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-sound",
+      "name": "Sound Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-later",
+      "name": "Later Work",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-two",
+      "name": "Two-Reelers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-one",
+      "name": "One-Reelers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-luke",
+      "name": "Lonesome Luke",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-early",
+      "name": "Early Bit Parts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-silent",
+      "name": "Silent Era | 1921–1928",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-mickey",
+      "name": "Mickey Mouse",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-silly",
+      "name": "Silly Symphonies",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-donald",
+      "name": "Donald Duck",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-goofy",
+      "name": "Goofy",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-pluto",
+      "name": "Pluto",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-chip",
+      "name": "Chip 'n' Dale, Figaro & Humphrey",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-war",
+      "name": "Wartime & Educational",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-one",
+      "name": "One-Offs & Specials",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-modern",
+      "name": "Modern Shorts | 1981–Now",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-ga",
+      "name": "Golden Age | 1937–1942",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-wt",
+      "name": "Wartime | 1943–1949",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-si",
+      "name": "Silver Age | 1950–1967",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-br",
+      "name": "Bronze Age | 1970–1988",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-re",
+      "name": "Renaissance | 1989–1999",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-oo",
+      "name": "2000s | 2000–2008",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-rv",
+      "name": "Revival | 2009–Now",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-pa",
+      "name": "Part-Animated",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sk-films",
+      "name": "Stephen King Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "sk-tv",
+      "name": "Stephen King Television",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "sk-dollar",
+      "name": "Stephen King Dollar Babies",
+      "showInHome": false
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
