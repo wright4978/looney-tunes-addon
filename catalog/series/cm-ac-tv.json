@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0042094",
+   "type": "series",
+   "name": "The Colgate Comedy Hour",
+   "releaseInfo": "1950",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0042094.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0042094/img"
+  },
+  {
+   "id": "tt0044229",
+   "type": "series",
+   "name": "The Abbott and Costello Show",
+   "releaseInfo": "1952",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0044229.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0044229/img"
+  },
+  {
+   "id": "tt0809670",
+   "type": "movie",
+   "name": "Abbott and Costello Christmas Show",
+   "releaseInfo": "1952",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0809670.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0809670/img"
+  },
+  {
+   "id": "tt0059962",
+   "type": "series",
+   "name": "The Abbott and Costello Cartoon Show",
+   "releaseInfo": "1967",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0059962.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0059962/img"
+  }
+ ]
+}

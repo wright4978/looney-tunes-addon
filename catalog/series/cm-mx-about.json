@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0251231",
+   "type": "movie",
+   "name": "The Marx Brothers in a Nutshell",
+   "releaseInfo": "1982",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0251231.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0251231/img"
+  },
+  {
+   "id": "tt0142366",
+   "type": "movie",
+   "name": "The One, the Only... Groucho",
+   "releaseInfo": "1991",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0142366.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0142366/img"
+  },
+  {
+   "id": "tt0126108",
+   "type": "movie",
+   "name": "The Unknown Marx Brothers",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0126108.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0126108/img"
+  },
+  {
+   "id": "tt22504318",
+   "type": "movie",
+   "name": "Groucho & Cavett",
+   "releaseInfo": "2022",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt22504318.jpg",
+   "background": "https://images.metahub.space/background/medium/tt22504318/img"
+  }
+ ]
+}

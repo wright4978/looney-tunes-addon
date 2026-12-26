@@ -1,0 +1,44 @@
+{
+ "metas": [
+  {
+   "id": "tt0292421",
+   "type": "movie",
+   "name": "10,000 Kids and a Cop",
+   "releaseInfo": "1948",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0292421.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0292421/img"
+  },
+  {
+   "id": "tt0059921",
+   "type": "movie",
+   "name": "The World of Abbott and Costello",
+   "releaseInfo": "1965",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0059921.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0059921/img"
+  },
+  {
+   "id": "tt0077279",
+   "type": "movie",
+   "name": "Bud and Lou",
+   "releaseInfo": "1978",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0077279.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0077279/img"
+  },
+  {
+   "id": "tt0254061",
+   "type": "movie",
+   "name": "Abbott and Costello Meet Jerry Seinfeld",
+   "releaseInfo": "1994",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0254061.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0254061/img"
+  },
+  {
+   "id": "tt0321539",
+   "type": "movie",
+   "name": "Abbott and Costello Meet the Monsters!",
+   "releaseInfo": "2000",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0321539.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0321539/img"
+  }
+ ]
+}
