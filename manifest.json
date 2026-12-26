@@ -1892,19 +1892,19 @@
     {
       "type": "movie",
       "id": "sk-films",
-      "name": "Stephen King Films",
+      "name": "Films",
       "showInHome": false
     },
     {
-      "type": "series",
+      "type": "movie",
       "id": "sk-tv",
-      "name": "Stephen King Television",
+      "name": "Television",
       "showInHome": false
     },
     {
       "type": "movie",
       "id": "sk-dollar",
-      "name": "Stephen King Dollar Babies",
+      "name": "Dollar Babies",
       "showInHome": false
     }
   ],
