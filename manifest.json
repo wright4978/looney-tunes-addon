@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.32.0",
+  "version": "1.33.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1563,6 +1563,144 @@
     {
       "type": "series",
       "id": "cm-ac-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-martin",
+      "name": "Martin & Lewis",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-films",
+      "name": "Solo Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-tv",
+      "name": "TV & Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-jl-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-first",
+      "name": "First National Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-mutual",
+      "name": "Mutual Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-essanay",
+      "name": "Essanay Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-keystone",
+      "name": "Keystone Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-cc-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-silents",
+      "name": "Silent Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-shorts",
+      "name": "Silent Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-arbuckle",
+      "name": "With Fatty Arbuckle",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-talkies",
+      "name": "Talkies",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-sound",
+      "name": "Sound Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-later",
+      "name": "Later Work",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-bk-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-two",
+      "name": "Two-Reelers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-one",
+      "name": "One-Reelers",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-luke",
+      "name": "Lonesome Luke",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-early",
+      "name": "Early Bit Parts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-hl-about",
       "name": "About",
       "showInHome": false
     }
