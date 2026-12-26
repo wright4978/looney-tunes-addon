@@ -1,0 +1,188 @@
+{
+ "metas": [
+  {
+   "id": "tt0078748",
+   "type": "movie",
+   "name": "Alien",
+   "releaseInfo": "1979",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0078748.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0078748/img"
+  },
+  {
+   "id": "tt0090605",
+   "type": "movie",
+   "name": "Aliens",
+   "releaseInfo": "1986",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0090605.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0090605/img"
+  },
+  {
+   "id": "tt0103644",
+   "type": "movie",
+   "name": "Alien 3",
+   "releaseInfo": "1992",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0103644.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0103644/img"
+  },
+  {
+   "id": "tt0118583",
+   "type": "movie",
+   "name": "Alien Resurrection",
+   "releaseInfo": "1997",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0118583.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0118583/img"
+  },
+  {
+   "id": "tt0370263",
+   "type": "movie",
+   "name": "AVP: Alien vs. Predator",
+   "releaseInfo": "2004",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0370263.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0370263/img"
+  },
+  {
+   "id": "tt0758730",
+   "type": "movie",
+   "name": "Aliens vs. Predator: Requiem",
+   "releaseInfo": "2007",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0758730.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0758730/img"
+  },
+  {
+   "id": "tt1446714",
+   "type": "movie",
+   "name": "Prometheus",
+   "releaseInfo": "2012",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt1446714.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1446714/img"
+  },
+  {
+   "id": "tt2316204",
+   "type": "movie",
+   "name": "Alien: Covenant",
+   "releaseInfo": "2017",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt2316204.jpg",
+   "background": "https://images.metahub.space/background/medium/tt2316204/img"
+  },
+  {
+   "id": "tt18412256",
+   "type": "movie",
+   "name": "Alien: Romulus",
+   "releaseInfo": "2024",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt18412256.jpg",
+   "background": "https://images.metahub.space/background/medium/tt18412256/img"
+  },
+  {
+   "id": "tt13623632",
+   "type": "series",
+   "name": "Alien: Earth",
+   "releaseInfo": "2025",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt13623632.jpg",
+   "background": "https://images.metahub.space/background/medium/tt13623632/img"
+  },
+  {
+   "id": "tt10110646",
+   "type": "movie",
+   "name": "Alien: Containment",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt10110646.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10110646/img"
+  },
+  {
+   "id": "tt10135070",
+   "type": "movie",
+   "name": "Alien: Specimen",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt10135070.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10135070/img"
+  },
+  {
+   "id": "tt10150302",
+   "type": "movie",
+   "name": "Alien: Night Shift",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt10150302.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10150302/img"
+  },
+  {
+   "id": "tt10090626",
+   "type": "movie",
+   "name": "Alien: Ore",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt10090626/img",
+   "background": "https://images.metahub.space/background/medium/tt10090626/img"
+  },
+  {
+   "id": "tt10015040",
+   "type": "movie",
+   "name": "Alien: Harvest",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt10015040.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10015040/img"
+  },
+  {
+   "id": "tt10172856",
+   "type": "movie",
+   "name": "Alien: Alone",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt10172856.jpg",
+   "background": "https://images.metahub.space/background/medium/tt10172856/img"
+  },
+  {
+   "id": "tt0297720",
+   "type": "movie",
+   "name": "Alien Evolution",
+   "releaseInfo": "2001",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0297720.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0297720/img"
+  },
+  {
+   "id": "tt0342036",
+   "type": "movie",
+   "name": "The Alien Saga",
+   "releaseInfo": "2002",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0342036.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0342036/img"
+  },
+  {
+   "id": "tt0387056",
+   "type": "movie",
+   "name": "The Beast Within: Making Alien",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0387056.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0387056/img"
+  },
+  {
+   "id": "tt0387616",
+   "type": "movie",
+   "name": "Superior Firepower: Making Aliens",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0387616.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0387616/img"
+  },
+  {
+   "id": "tt0387374",
+   "type": "movie",
+   "name": "Wreckage and Rage: Making Alien 3",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0387374.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0387374/img"
+  },
+  {
+   "id": "tt0387469",
+   "type": "movie",
+   "name": "One Step Beyond: The Making of Alien Resurrection",
+   "releaseInfo": "2003",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0387469.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0387469/img"
+  },
+  {
+   "id": "tt8974964",
+   "type": "movie",
+   "name": "Memory: The Origins of Alien",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt8974964.jpg",
+   "background": "https://images.metahub.space/background/medium/tt8974964/img"
+  }
+ ]
+}

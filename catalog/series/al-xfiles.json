@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0106179",
+   "type": "series",
+   "name": "The X-Files",
+   "releaseInfo": "1993",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0106179.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0106179/img"
+  },
+  {
+   "id": "tt0120902",
+   "type": "movie",
+   "name": "The X-Files: Fight the Future",
+   "releaseInfo": "1998",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0120902.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0120902/img"
+  },
+  {
+   "id": "tt0443701",
+   "type": "movie",
+   "name": "The X-Files: I Want to Believe",
+   "releaseInfo": "2008",
+   "poster": "https://wright4978.github.io/poster-frames/al/tt0443701.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0443701/img"
+  }
+ ]
+}
