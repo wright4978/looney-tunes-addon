@@ -1,4 +1,0 @@
-<!doctype html><meta charset=utf-8><pre id=o>working</pre><script>
-const I=new URLSearchParams(location.search).get('i').split(',');
-const jp=(k,h)=>new Promise(z=>{const s=document.createElement('script');window['imdb$'+k]=x=>z(x.d||[]);s.onload=()=>setTimeout(()=>z([]),200);s.onerror=()=>z([]);s.src='https://'+['sg','v2.sg'][h%2]+'.media-imdb.com/suggests/'+k[0]+'/'+k+'.json';document.head.append(s)});
-(async()=>{const O=[];for(const i of I){const d=await jp(i,0);O.push(i+' '+d.filter(x=>/^tt/.test(x.id)).slice(0,/^tt/.test(i)?1:6).map(x=>x.id+'|'+x.l+'|'+x.y+'|'+(x.qid||'')+'|'+(x.i?x.i[0].split('/').pop().replace('._V1_.jpg','')+'|'+x.i[1]+'x'+x.i[2]:'-')+'|'+(x.s||'')).join(' ## '))}o.textContent='DONE\n'+O.join('\n')})()</script>
