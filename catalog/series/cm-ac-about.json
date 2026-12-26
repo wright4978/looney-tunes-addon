@@ -1,28 +1,20 @@
 {
  "metas": [
   {
-   "id": "tt0292421",
-   "type": "movie",
-   "name": "10,000 Kids and a Cop",
-   "releaseInfo": "1948",
-   "poster": "https://wright4978.github.io/poster-frames/cm/tt0292421.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0292421/img"
-  },
-  {
-   "id": "tt0059921",
-   "type": "movie",
-   "name": "The World of Abbott and Costello",
-   "releaseInfo": "1965",
-   "poster": "https://wright4978.github.io/poster-frames/cm/tt0059921.jpg",
-   "background": "https://images.metahub.space/background/medium/tt0059921/img"
-  },
-  {
    "id": "tt0077279",
    "type": "movie",
    "name": "Bud and Lou",
    "releaseInfo": "1978",
    "poster": "https://wright4978.github.io/poster-frames/cm/tt0077279.jpg",
    "background": "https://images.metahub.space/background/medium/tt0077279/img"
+  },
+  {
+   "id": "tt0333565",
+   "type": "movie",
+   "name": "Hey, Abbott!",
+   "releaseInfo": "1978",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt0333565.jpg",
+   "background": "https://images.metahub.space/background/medium/tt0333565/img"
   },
   {
    "id": "tt0254061",
@@ -33,12 +25,27 @@
    "background": "https://images.metahub.space/background/medium/tt0254061/img"
   },
   {
+   "id": "tt1208065",
+   "type": "movie",
+   "name": "Abbott and Costello Meet Biography",
+   "releaseInfo": "1996",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tt1208065.jpg",
+   "background": "https://images.metahub.space/background/medium/tt1208065/img"
+  },
+  {
    "id": "tt0321539",
    "type": "movie",
    "name": "Abbott and Costello Meet the Monsters!",
    "releaseInfo": "2000",
    "poster": "https://wright4978.github.io/poster-frames/cm/tt0321539.jpg",
    "background": "https://images.metahub.space/background/medium/tt0321539/img"
+  },
+  {
+   "id": "tmdb:1778362",
+   "type": "movie",
+   "name": "Abbott and Costello: Life and Legacy",
+   "releaseInfo": "2019",
+   "poster": "https://wright4978.github.io/poster-frames/cm/tmdb_1778362.jpg"
   }
  ]
 }
