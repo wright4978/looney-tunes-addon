@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.30.0",
+  "version": "1.31.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1414,6 +1414,90 @@
       "type": "series",
       "id": "pc-brakhage",
       "name": "Stan Brakhage",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-curly",
+      "name": "Curly Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-shemp",
+      "name": "Shemp Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-joe",
+      "name": "Joe Besser Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-features",
+      "name": "Features",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-healy",
+      "name": "Ted Healy Years",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-st-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-solo",
+      "name": "Solo Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-tv",
+      "name": "TV & Shorts",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-mx-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-films",
+      "name": "Films",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-tv",
+      "name": "Television",
+      "showInHome": false
+    },
+    {
+      "type": "series",
+      "id": "cm-ac-about",
+      "name": "Extras",
       "showInHome": false
     }
   ],
