@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.38.1",
+  "version": "1.39.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1431,6 +1431,54 @@
       "type": "series",
       "id": "hn-one-offs",
       "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-amityville",
+      "name": "Amityville",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-poltergeist",
+      "name": "Poltergeist",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-hill-house",
+      "name": "Hill House",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-william-castle",
+      "name": "William Castle",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-house",
+      "name": "House",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-old-dark-houses",
+      "name": "Old Dark Houses",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-one-offs",
+      "name": "One-Offs",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "hh-television",
+      "name": "TV Movies & Series",
       "showInHome": false
     },
     {
