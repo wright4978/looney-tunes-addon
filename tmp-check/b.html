@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>b</title><p id=o>working</p><script>
+(async()=>{const R=[];const T=async(n,u,f,opt)=>{const a=Date.now();try{const r=await fetch(u,opt);const s=await r.text();let v='';try{v=f(JSON.parse(s))}catch(e){v=s.slice(0,150)}R.push(n+' '+r.status+' '+(Date.now()-a)+'ms '+v)}catch(e){R.push(n+' '+e)}};
+const S=q=>'https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q),c=j=>j.results.bindings.length+' '+JSON.stringify(j.results.bindings.slice(0,2).map(x=>Object.values(x).map(y=>y.value)));
+await T('fandom',S('SELECT ?m ?f WHERE{?i wdt:P6262 ?f;wdt:P345 ?m.FILTER(STRSTARTS(?f,"disney:"))}'),c);
+await T('comp',S('SELECT ?m ?l ?d WHERE{VALUES ?c{wd:Q7414 wd:Q1047410 wd:Q2915480 wd:Q1323594}?i wdt:P272 ?c;wdt:P345 ?m.OPTIONAL{?i wdt:P577 ?d}OPTIONAL{?i rdfs:label ?l.FILTER(LANG(?l)="en")}}'),c);
+await T('ser',S('SELECT ?s ?sl (COUNT(?i) AS ?n) WHERE{?i wdt:P179 ?s;wdt:P345 ?m;wdt:P272 wd:Q1047410.?s rdfs:label ?sl.FILTER(LANG(?sl)="en")}GROUP BY ?s ?sl ORDER BY DESC(?n) LIMIT 15'),j=>JSON.stringify(j.results.bindings.map(x=>[x.sl.value,x.n.value])));
+await T('cin','https://v3-cinemeta.strem.io/catalog/movie/top/search=Clock%20Cleaners.json',j=>JSON.stringify(j.metas.slice(0,3).map(x=>[x.id,x.name,x.releaseInfo])));
+await T('enwd','https://en.wikipedia.org/w/api.php?origin=*&format=json&action=query&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=Clock%20Cleaners|Pigs%20Is%20Pigs',j=>JSON.stringify(j.query.pages));
+o.textContent='DONE '+R.join(' ## ')})()</script>
