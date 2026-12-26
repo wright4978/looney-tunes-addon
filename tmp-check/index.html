@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>c</title><pre id=o style="white-space:pre-wrap;font:10px Arial">working</pre><script>
+const q=new URLSearchParams(location.search),W='https://disney.fandom.com/api.php?origin=*&format=json&';
+const J=async u=>{for(let t=0;t<4;t++){try{const r=await fetch(u);if(r.ok)return await r.json()}catch(e){}await new Promise(r=>setTimeout(r,1000*(t+1)))}throw u};
+const tx=e=>e?e.textContent.replace(/\[[^\]]*\]/g,'').replace(/\s+/g,' ').trim():'';
+const out=s=>o.textContent='DONE\n'+s;
+(async()=>{try{
+if(q.get('m')=='pages'){let r=[];for(const p of ['List of animated shorts','List of Disney','Walt Disney Productions short']){const j=await J(W+'action=query&list=allpages&aplimit=100&apprefix='+encodeURIComponent(p));r.push(...j.query.allpages.map(x=>x.title))}out(r.join('\n'))}
+if(q.get('m')=='tab'){const j=await J((q.get('w')?'https://en.wikipedia.org/w/api.php?origin=*&format=json&':W)+'action=parse&redirects=1&prop=text&page='+encodeURIComponent(q.get('p')));const d=new DOMParser().parseFromString(j.parse.text['*'],'text/html');const r=[];d.querySelectorAll('h2,h3,table').forEach(e=>{if(e.tagName!='TABLE'){r.push('# '+tx(e));return}const span={};e.querySelectorAll('tr').forEach(tr=>{const c=[];let k=0;const put=()=>{while(span[k]&&span[k][0]>0){c[k]=span[k][1];span[k][0]--;k++}};put();[...tr.children].forEach(td=>{const a=td.querySelector('a[title]');let v=tx(td).slice(0,60);if(k<3&&a&&a.title!=v)v+=' {'+a.title+'}';const rs=+td.getAttribute('rowspan')||1,cs=+td.getAttribute('colspan')||1;for(let z=0;z<cs;z++){c[k]=v;if(rs>1)span[k]=[rs-1,v];k++}put()});r.push(c.slice(0,+q.get('c')||5).join('|'))})});out(r.join('\n'))}
+}catch(e){o.textContent='ERR '+e}})()</script>
