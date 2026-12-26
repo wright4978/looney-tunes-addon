@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.33.0",
+  "version": "1.34.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1701,6 +1701,126 @@
     {
       "type": "series",
       "id": "cm-hl-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-silent",
+      "name": "Silent Era | 1921–1928",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-mickey",
+      "name": "Mickey Mouse",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-silly",
+      "name": "Silly Symphonies",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-donald",
+      "name": "Donald Duck",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-goofy",
+      "name": "Goofy",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-pluto",
+      "name": "Pluto",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-chip",
+      "name": "Chip 'n' Dale, Figaro & Humphrey",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-war",
+      "name": "Wartime & Educational",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-one",
+      "name": "One-Offs & Specials",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-modern",
+      "name": "Modern Shorts | 1981–Now",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-s-about",
+      "name": "About",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-ga",
+      "name": "Golden Age | 1937–1942",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-wt",
+      "name": "Wartime | 1943–1949",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-si",
+      "name": "Silver Age | 1950–1967",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-br",
+      "name": "Bronze Age | 1970–1988",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-re",
+      "name": "Renaissance | 1989–1999",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-oo",
+      "name": "2000s | 2000–2008",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-rv",
+      "name": "Revival | 2009–Now",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-pa",
+      "name": "Part-Animated",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "dis-m-about",
       "name": "About",
       "showInHome": false
     }
