@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>t</title><style>body{margin:0;background:#222;color:#fff;font:13px Arial}#o{white-space:pre-wrap}</style><pre id=o>working</pre><script>
+(async()=>{const L=[navigator.hardwareConcurrency+' cores'];
+const js=(u,cb)=>new Promise(z=>{const s=document.createElement('script');window[cb]=x=>z(JSON.stringify(x).slice(0,400));s.onload=()=>setTimeout(()=>z('loaded no cb'),300);s.onerror=()=>z('err');s.src=u;document.head.append(s)});
+L.push(await js('https://sg.media-imdb.com/suggests/t/tt0066518.json','imdb$tt0066518'));
+L.push(await js('https://v2.sg.media-imdb.com/suggests/t/tt0066518.json','imdb$tt0066518'));
+L.push(await js('https://v3.sg.media-imdb.com/suggestion/x/tt0066518.json?callback=zz','zz'));
+for(const u of ['https://v2.sg.media-imdb.com/suggestion/t/tt0066518.json','https://sg.media-imdb.com/suggestion/x/tt0066518.json','https://v2.sg.media-imdb.com/suggestion/titles/x/tt0066518.json','https://images.metahub.space/poster/large/tt0066518/img','https://m.media-amazon.com/images/M/MV5BOWY5Y2QzMTktOWRhOS00YTAyLWI4MWMtZTBlMjY5NGUyNjJmXkEyXkFqcGc@._V1_UY1200_.jpg','https://api.graphql.imdb.com/?query=%7Btitle(id%3A%22tt0066518%22)%7BprimaryImage%7Burl%7D%7D%7D','https://caching.graphql.imdb.com/'])try{const r=await fetch(u);L.push(u.slice(8,40)+' '+r.status+' '+(await r.text()).slice(0,200).replace(/[^ -~]/g,''))}catch(e){L.push(u.slice(8,40)+' '+e)}
+o.textContent='DONE\n'+L.join('\n')})()</script>
