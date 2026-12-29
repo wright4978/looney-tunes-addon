@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0067824",
+      "type": "movie",
+      "name": "The Big Boss",
+      "releaseInfo": "1971",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0067824%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0067824/img"
+    },
+    {
+      "id": "tt0068767",
+      "type": "movie",
+      "name": "Fist of Fury",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068767%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068767/img"
+    },
+    {
+      "id": "tt0068935",
+      "type": "movie",
+      "name": "The Way of the Dragon",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068935%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068935/img"
+    },
+    {
+      "id": "tt0070034",
+      "type": "movie",
+      "name": "Enter the Dragon",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0070034%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070034/img"
+    },
+    {
+      "id": "tt0827709",
+      "type": "movie",
+      "name": "The Green Hornet",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0827709%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0827709/img"
+    },
+    {
+      "id": "tt0077594",
+      "type": "movie",
+      "name": "Game of Death",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077594%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077594/img"
+    },
+    {
+      "id": "tt0076709",
+      "type": "movie",
+      "name": "Game of Death II",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0076709%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0076709/img"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0065450",
+      "type": "movie",
+      "name": "Vengeance!",
+      "releaseInfo": "1970",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0065450%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0065450/img"
+    },
+    {
+      "id": "tt0067025",
+      "type": "movie",
+      "name": "Duel of Fists",
+      "releaseInfo": "1971",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0067025%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0067025/img"
+    },
+    {
+      "id": "tt0068310",
+      "type": "movie",
+      "name": "The Boxer from Shantung",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068310%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068310/img"
+    },
+    {
+      "id": "tt0072991",
+      "type": "movie",
+      "name": "Five Shaolin Masters",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0072991%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0072991/img"
+    },
+    {
+      "id": "tt0075202",
+      "type": "movie",
+      "name": "Shaolin Temple",
+      "releaseInfo": "1976",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0075202%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0075202/img"
+    },
+    {
+      "id": "tt0077292",
+      "type": "movie",
+      "name": "Crippled Avengers",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077292%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077292/img"
+    },
+    {
+      "id": "tt0077973",
+      "type": "movie",
+      "name": "Invincible Shaolin",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077973%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077973/img"
+    },
+    {
+      "id": "tt0077559",
+      "type": "movie",
+      "name": "The Five Venoms",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077559%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077559/img"
+    },
+    {
+      "id": "tt0079372",
+      "type": "movie",
+      "name": "The Kid with the Golden Arm",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079372%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079372/img"
+    },
+    {
+      "id": "tt0084921",
+      "type": "movie",
+      "name": "Five Element Ninjas",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084921%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084921/img"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0070297",
+      "type": "movie",
+      "name": "The Legend of the 7 Golden Vampires",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BM2I3MTU5ZTYtOTJiYy00M2VlLTk4MWMtOTU2OWU5Y2EzYTA4XkEyXkFqcGc%40._V1_QL95_UX470_.jpg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070297/img"
+    },
+    {
+      "id": "tt0080827",
+      "type": "movie",
+      "name": "Encounters of the Spooky Kind",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080827%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080827/img"
+    },
+    {
+      "id": "tt0084587",
+      "type": "movie",
+      "name": "The Dead and the Deadly",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084587%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084587/img"
+    },
+    {
+      "id": "tt0084557",
+      "type": "movie",
+      "name": "The Miracle Fighters",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084557%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084557/img"
+    },
+    {
+      "id": "tt0089371",
+      "type": "movie",
+      "name": "Mr. Vampire",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0089371%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0089371/img"
+    },
+    {
+      "id": "tt0091293",
+      "type": "movie",
+      "name": "Mr. Vampire II",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0091293%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0091293/img"
+    },
+    {
+      "id": "tt0093422",
+      "type": "movie",
+      "name": "Mr. Vampire III",
+      "releaseInfo": "1987",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0093422%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0093422/img"
+    },
+    {
+      "id": "tt0099881",
+      "type": "movie",
+      "name": "Mr. Vampire IV",
+      "releaseInfo": "1988",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0099881%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0099881/img"
+    },
+    {
+      "id": "tt0098150",
+      "type": "movie",
+      "name": "Magic Cop",
+      "releaseInfo": "1990",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0098150%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0098150/img"
+    },
+    {
+      "id": "tt0080828",
+      "type": "movie",
+      "name": "Spooky Encounters II",
+      "releaseInfo": "1990",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080828%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080828/img"
+    }
+  ]
+}

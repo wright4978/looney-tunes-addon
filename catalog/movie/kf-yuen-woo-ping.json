@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0080179",
+      "type": "movie",
+      "name": "Drunken Master",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080179%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080179/img"
+    },
+    {
+      "id": "tt0078252",
+      "type": "movie",
+      "name": "Snake in the Eagle's Shadow",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0078252%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0078252/img"
+    },
+    {
+      "id": "tt0079472",
+      "type": "movie",
+      "name": "The Magnificent Butcher",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079472%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079472/img"
+    },
+    {
+      "id": "tt0083352",
+      "type": "movie",
+      "name": "Dreadnaught",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0083352%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0083352/img"
+    },
+    {
+      "id": "tt0084557",
+      "type": "movie",
+      "name": "The Miracle Fighters",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084557%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084557/img"
+    },
+    {
+      "id": "tt0108148",
+      "type": "movie",
+      "name": "Iron Monkey",
+      "releaseInfo": "1993",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0108148%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0108148/img"
+    },
+    {
+      "id": "tt0108281",
+      "type": "movie",
+      "name": "Tai Chi Master",
+      "releaseInfo": "1993",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0108281%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0108281/img"
+    },
+    {
+      "id": "tt0111800",
+      "type": "movie",
+      "name": "Wing Chun",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0111800%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0111800/img"
+    },
+    {
+      "id": "tt1425257",
+      "type": "movie",
+      "name": "True Legend",
+      "releaseInfo": "2010",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt1425257%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt1425257/img"
+    },
+    {
+      "id": "tt7262882",
+      "type": "movie",
+      "name": "Master Z: Ip Man Legacy",
+      "releaseInfo": "2018",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt7262882%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt7262882/img"
+    }
+  ]
+}

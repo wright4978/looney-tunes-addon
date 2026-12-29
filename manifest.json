@@ -1,6 +1,6 @@
 {
   "id": "com.mikewright.looneytunes.titlecards",
-  "version": "1.40.0",
+  "version": "1.41.0",
   "name": "Mike's Animation Catalogs",
   "description": "Looney Tunes with original title cards, MTV 90s animation, and Matt Groening shows by season and holiday.",
   "resources": [
@@ -1971,6 +1971,168 @@
       "type": "movie",
       "id": "sk-dollar",
       "name": "Dollar Babies",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-early-kung-fu",
+      "name": "Early Kung Fu",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-shaw-brothers",
+      "name": "Shaw Brothers",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-golden-harvest",
+      "name": "Golden Harvest",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-independent-studios",
+      "name": "Independent Studios",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-taiwanese-kung-fu",
+      "name": "Taiwanese Kung Fu",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-bruce-lee",
+      "name": "Bruce Lee",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-bruceploitation",
+      "name": "Bruceploitation",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-jackie-chan",
+      "name": "Jackie Chan",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-sammo-hung",
+      "name": "Sammo Hung",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-yuen-biao",
+      "name": "Yuen Biao",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-jet-li",
+      "name": "Jet Li",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-the-venom-mob",
+      "name": "The Venom Mob",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-lau-kar-leung",
+      "name": "Lau Kar-leung",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-chang-cheh",
+      "name": "Chang Cheh",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-yuen-woo-ping",
+      "name": "Yuen Woo-ping",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-shaolin",
+      "name": "Shaolin",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-wong-fei-hung",
+      "name": "Wong Fei-hung",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-drunken-boxing",
+      "name": "Drunken Boxing",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-animal-styles",
+      "name": "Animal Styles",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-female-fighters",
+      "name": "Female Fighters",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-kung-fu-comedy",
+      "name": "Kung Fu Comedy",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-supernatural-kung-fu",
+      "name": "Supernatural Kung Fu",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-ninjasploitation",
+      "name": "Ninjasploitation",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-contemporary-action",
+      "name": "Contemporary Action",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-modern-kung-fu",
+      "name": "Modern Kung Fu",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-western-kung-fu",
+      "name": "Western Kung Fu",
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "kf-documentaries",
+      "name": "Documentaries",
       "showInHome": false
     }
   ],

@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "tt0080179",
+      "type": "movie",
+      "name": "Drunken Master",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080179%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080179/img"
+    },
+    {
+      "id": "tt0079472",
+      "type": "movie",
+      "name": "The Magnificent Butcher",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079472%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079472/img"
+    },
+    {
+      "id": "tt0103285",
+      "type": "movie",
+      "name": "Once Upon a Time in China",
+      "releaseInfo": "1991",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0103285%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0103285/img"
+    },
+    {
+      "id": "tt0105839",
+      "type": "movie",
+      "name": "Once Upon a Time in China II",
+      "releaseInfo": "1992",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0105839%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0105839/img"
+    },
+    {
+      "id": "tt0108148",
+      "type": "movie",
+      "name": "Iron Monkey",
+      "releaseInfo": "1993",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0108148%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0108148/img"
+    },
+    {
+      "id": "tt0108592",
+      "type": "movie",
+      "name": "Once Upon a Time in China III",
+      "releaseInfo": "1993",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0108592%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0108592/img"
+    },
+    {
+      "id": "tt0111512",
+      "type": "movie",
+      "name": "Drunken Master II",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0111512%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0111512/img"
+    },
+    {
+      "id": "tt0120530",
+      "type": "movie",
+      "name": "Once Upon a Time in China and America",
+      "releaseInfo": "1997",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0120530%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0120530/img"
+    },
+    {
+      "id": "tt3469592",
+      "type": "movie",
+      "name": "Rise of the Legend",
+      "releaseInfo": "2014",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt3469592%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt3469592/img"
+    }
+  ]
+}

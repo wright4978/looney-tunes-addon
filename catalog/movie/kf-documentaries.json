@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0075788",
+      "type": "movie",
+      "name": "Bruce Lee: The Legend",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0075788%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0075788/img"
+    },
+    {
+      "id": "tt0109433",
+      "type": "movie",
+      "name": "Cinema of Vengeance",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0109433%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0109433/img"
+    },
+    {
+      "id": "tt0407534",
+      "type": "movie",
+      "name": "The Art of Action: Martial Arts in the Movies",
+      "releaseInfo": "2002",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0407534%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0407534/img"
+    },
+    {
+      "id": "tt1954299",
+      "type": "movie",
+      "name": "I Am Bruce Lee",
+      "releaseInfo": "2012",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt1954299%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt1954299/img"
+    },
+    {
+      "id": "tt9169764",
+      "type": "movie",
+      "name": "Iron Fists and Kung Fu Kicks",
+      "releaseInfo": "2019",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt9169764%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt9169764/img"
+    },
+    {
+      "id": "tt15392272",
+      "type": "movie",
+      "name": "Kung Fu Stuntmen",
+      "releaseInfo": "2020",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt15392272%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt15392272/img"
+    },
+    {
+      "id": "tt27331483",
+      "type": "movie",
+      "name": "Enter the Clones of Bruce",
+      "releaseInfo": "2023",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt27331483%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt27331483/img"
+    }
+  ]
+}

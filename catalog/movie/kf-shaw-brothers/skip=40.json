@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "tt0079899",
+      "type": "movie",
+      "name": "The Brave Archer and His Mate",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079899%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079899/img"
+    },
+    {
+      "id": "tt0086606",
+      "type": "movie",
+      "name": "The Eight Diagram Pole Fighter",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0086606%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0086606/img"
+    },
+    {
+      "id": "tt0089029",
+      "type": "movie",
+      "name": "Disciples of the 36th Chamber",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0089029%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0089029/img"
+    },
+    {
+      "id": "tt0091607",
+      "type": "movie",
+      "name": "Martial Arts of Shaolin",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0091607%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0091607/img"
+    }
+  ]
+}

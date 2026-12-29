@@ -1,0 +1,356 @@
+{
+  "metas": [
+    {
+      "id": "tt0065999",
+      "type": "movie",
+      "name": "The Chinese Boxer",
+      "releaseInfo": "1970",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0065999%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0065999/img"
+    },
+    {
+      "id": "tt0065450",
+      "type": "movie",
+      "name": "Vengeance!",
+      "releaseInfo": "1970",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0065450%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0065450/img"
+    },
+    {
+      "id": "tt0067025",
+      "type": "movie",
+      "name": "Duel of Fists",
+      "releaseInfo": "1971",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0067025%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0067025/img"
+    },
+    {
+      "id": "tt0070800",
+      "type": "movie",
+      "name": "King Boxer",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0070800%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070800/img"
+    },
+    {
+      "id": "tt0067037",
+      "type": "movie",
+      "name": "The Angry Guest",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0067037%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0067037/img"
+    },
+    {
+      "id": "tt0068310",
+      "type": "movie",
+      "name": "The Boxer from Shantung",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068310%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068310/img"
+    },
+    {
+      "id": "tt0069265",
+      "type": "movie",
+      "name": "The Water Margin",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0069265%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0069265/img"
+    },
+    {
+      "id": "tt0069881",
+      "type": "movie",
+      "name": "The Blood Brothers",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0069881%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0069881/img"
+    },
+    {
+      "id": "tt0069959",
+      "type": "movie",
+      "name": "The Delinquent",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0069959%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0069959/img"
+    },
+    {
+      "id": "tt0069938",
+      "type": "movie",
+      "name": "The Iron Bodyguard",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0069938%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0069938/img"
+    },
+    {
+      "id": "tt0068442",
+      "type": "movie",
+      "name": "The Pirate",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068442%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068442/img"
+    },
+    {
+      "id": "tt0072991",
+      "type": "movie",
+      "name": "Five Shaolin Masters",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0072991%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0072991/img"
+    },
+    {
+      "id": "tt0070051",
+      "type": "movie",
+      "name": "Heroes Two",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0070051%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070051/img"
+    },
+    {
+      "id": "tt0072150",
+      "type": "movie",
+      "name": "Men from the Monastery",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0072150%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0072150/img"
+    },
+    {
+      "id": "tt0071619",
+      "type": "movie",
+      "name": "Shaolin Martial Arts",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0071619%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0071619/img"
+    },
+    {
+      "id": "tt0070297",
+      "type": "movie",
+      "name": "The Legend of the 7 Golden Vampires",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BM2I3MTU5ZTYtOTJiYy00M2VlLTk4MWMtOTU2OWU5Y2EzYTA4XkEyXkFqcGc%40._V1_QL95_UX470_.jpg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070297/img"
+    },
+    {
+      "id": "tt0080151",
+      "type": "movie",
+      "name": "The Savage Five",
+      "releaseInfo": "1974",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080151%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080151/img"
+    },
+    {
+      "id": "tt0073121",
+      "type": "movie",
+      "name": "Disciples of Shaolin",
+      "releaseInfo": "1975",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0073121%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0073121/img"
+    },
+    {
+      "id": "tt0071512",
+      "type": "movie",
+      "name": "The Flying Guillotine",
+      "releaseInfo": "1975",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0071512%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0071512/img"
+    },
+    {
+      "id": "tt0073700",
+      "type": "movie",
+      "name": "The Spiritual Boxer",
+      "releaseInfo": "1975",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0073700%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0073700/img"
+    },
+    {
+      "id": "tt0074300",
+      "type": "movie",
+      "name": "Challenge of the Masters",
+      "releaseInfo": "1976",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0074300%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0074300/img"
+    },
+    {
+      "id": "tt0075202",
+      "type": "movie",
+      "name": "Shaolin Temple",
+      "releaseInfo": "1976",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0075202%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0075202/img"
+    },
+    {
+      "id": "tt0075031",
+      "type": "movie",
+      "name": "The Boxer Rebellion",
+      "releaseInfo": "1976",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0075031%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0075031/img"
+    },
+    {
+      "id": "tt0076168",
+      "type": "movie",
+      "name": "Executioners from Shaolin",
+      "releaseInfo": "1977",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0076168%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0076168/img"
+    },
+    {
+      "id": "tt0077292",
+      "type": "movie",
+      "name": "Crippled Avengers",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077292%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077292/img"
+    },
+    {
+      "id": "tt0077559",
+      "type": "movie",
+      "name": "Five Deadly Venoms",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077559%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077559/img"
+    },
+    {
+      "id": "tt0080172",
+      "type": "movie",
+      "name": "Heroes of the East",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080172%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080172/img"
+    },
+    {
+      "id": "tt0077973",
+      "type": "movie",
+      "name": "Invincible Shaolin",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077973%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077973/img"
+    },
+    {
+      "id": "tt0078243",
+      "type": "movie",
+      "name": "The 36th Chamber of Shaolin",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0078243%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0078243/img"
+    },
+    {
+      "id": "tt0079432",
+      "type": "movie",
+      "name": "Dirty Ho",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079432%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079432/img"
+    },
+    {
+      "id": "tt0079147",
+      "type": "movie",
+      "name": "Mad Monkey Kung Fu",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079147%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079147/img"
+    },
+    {
+      "id": "tt0079372",
+      "type": "movie",
+      "name": "The Kid with the Golden Arm",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079372%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079372/img"
+    },
+    {
+      "id": "tt0079043",
+      "type": "movie",
+      "name": "The Magnificent Ruffians",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079043%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079043/img"
+    },
+    {
+      "id": "tt0081494",
+      "type": "movie",
+      "name": "Return to the 36th Chamber",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0081494%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0081494/img"
+    },
+    {
+      "id": "tt0080743",
+      "type": "movie",
+      "name": "The Flag of Iron",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080743%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080743/img"
+    },
+    {
+      "id": "tt0083343",
+      "type": "movie",
+      "name": "Martial Club",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0083343%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0083343/img"
+    },
+    {
+      "id": "tt0082153",
+      "type": "movie",
+      "name": "Masked Avengers",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0082153%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0082153/img"
+    },
+    {
+      "id": "tt0080717",
+      "type": "movie",
+      "name": "My Young Auntie",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080717%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080717/img"
+    },
+    {
+      "id": "tt0084921",
+      "type": "movie",
+      "name": "Five Element Ninjas",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084921%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084921/img"
+    },
+    {
+      "id": "tt0084671",
+      "type": "movie",
+      "name": "Legendary Weapons of China",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084671%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084671/img"
+    },
+    {
+      "id": "tt0079899",
+      "type": "movie",
+      "name": "The Brave Archer and His Mate",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079899%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079899/img"
+    },
+    {
+      "id": "tt0086606",
+      "type": "movie",
+      "name": "The Eight Diagram Pole Fighter",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0086606%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0086606/img"
+    },
+    {
+      "id": "tt0089029",
+      "type": "movie",
+      "name": "Disciples of the 36th Chamber",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0089029%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0089029/img"
+    },
+    {
+      "id": "tt0091607",
+      "type": "movie",
+      "name": "Martial Arts of Shaolin",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0091607%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0091607/img"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0082332",
+      "type": "movie",
+      "name": "Enter the Ninja",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0082332%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0082332/img"
+    },
+    {
+      "id": "tt0084921",
+      "type": "movie",
+      "name": "Five Element Ninjas",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084921%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084921/img"
+    },
+    {
+      "id": "tt0084267",
+      "type": "movie",
+      "name": "Ninja in the Dragon's Den",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084267%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084267/img"
+    },
+    {
+      "id": "tt0086192",
+      "type": "movie",
+      "name": "Revenge of the Ninja",
+      "releaseInfo": "1983",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0086192%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0086192/img"
+    },
+    {
+      "id": "tt0087805",
+      "type": "movie",
+      "name": "Ninja III: The Domination",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0087805%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0087805/img"
+    },
+    {
+      "id": "tt0199850",
+      "type": "movie",
+      "name": "Ninja Thunderbolt",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0199850%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0199850/img"
+    },
+    {
+      "id": "tt0088708",
+      "type": "movie",
+      "name": "American Ninja",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0088708%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0088708/img"
+    },
+    {
+      "id": "tt0199849",
+      "type": "movie",
+      "name": "Ninja Terminator",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0199849%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0199849/img"
+    },
+    {
+      "id": "tt0066151",
+      "type": "movie",
+      "name": "Ninja Destroyer",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0066151%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0066151/img"
+    },
+    {
+      "id": "tt0199865",
+      "type": "movie",
+      "name": "Ninja: Silent Assassin",
+      "releaseInfo": "1987",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0199865%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0199865/img"
+    }
+  ]
+}

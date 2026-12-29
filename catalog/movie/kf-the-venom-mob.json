@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "tt0077292",
+      "type": "movie",
+      "name": "Crippled Avengers",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077292%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077292/img"
+    },
+    {
+      "id": "tt0077973",
+      "type": "movie",
+      "name": "Invincible Shaolin",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077973%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077973/img"
+    },
+    {
+      "id": "tt0077559",
+      "type": "movie",
+      "name": "The Five Venoms",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0077559%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0077559/img"
+    },
+    {
+      "id": "tt0079372",
+      "type": "movie",
+      "name": "The Kid with the Golden Arm",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079372%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079372/img"
+    },
+    {
+      "id": "tt0079043",
+      "type": "movie",
+      "name": "The Magnificent Ruffians",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079043%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079043/img"
+    },
+    {
+      "id": "tt0080743",
+      "type": "movie",
+      "name": "The Flag of Iron",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080743%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080743/img"
+    },
+    {
+      "id": "tt0081404",
+      "type": "movie",
+      "name": "The Rebel Intruders",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0081404%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0081404/img"
+    },
+    {
+      "id": "tt0078428",
+      "type": "movie",
+      "name": "Two Champions of Shaolin",
+      "releaseInfo": "1980",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0078428%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0078428/img"
+    },
+    {
+      "id": "tt0082153",
+      "type": "movie",
+      "name": "Masked Avengers",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0082153%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0082153/img"
+    },
+    {
+      "id": "tt0084921",
+      "type": "movie",
+      "name": "Five Element Ninjas",
+      "releaseInfo": "1982",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0084921%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0084921/img"
+    }
+  ]
+}

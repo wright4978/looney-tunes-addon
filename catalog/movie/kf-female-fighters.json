@@ -1,0 +1,92 @@
+{
+  "metas": [
+    {
+      "id": "tt0068676",
+      "type": "movie",
+      "name": "Hapkido",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0068676%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0068676/img"
+    },
+    {
+      "id": "tt0069380",
+      "type": "movie",
+      "name": "Lady Whirlwind",
+      "releaseInfo": "1972",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0069380%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0069380/img"
+    },
+    {
+      "id": "tt0070768",
+      "type": "movie",
+      "name": "When Taekwondo Strikes",
+      "releaseInfo": "1973",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0070768%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0070768/img"
+    },
+    {
+      "id": "tt0080717",
+      "type": "movie",
+      "name": "My Young Auntie",
+      "releaseInfo": "1981",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080717%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080717/img"
+    },
+    {
+      "id": "tt0093229",
+      "type": "movie",
+      "name": "Yes, Madam!",
+      "releaseInfo": "1985",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0093229%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0093229/img"
+    },
+    {
+      "id": "tt0094374",
+      "type": "movie",
+      "name": "Righting Wrongs",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0094374%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0094374/img"
+    },
+    {
+      "id": "tt0091229",
+      "type": "movie",
+      "name": "Royal Warriors",
+      "releaseInfo": "1986",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0091229%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0091229/img"
+    },
+    {
+      "id": "tt0097539",
+      "type": "movie",
+      "name": "In the Line of Duty 4",
+      "releaseInfo": "1989",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0097539%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0097539/img"
+    },
+    {
+      "id": "tt0105619",
+      "type": "movie",
+      "name": "The Heroic Trio",
+      "releaseInfo": "1993",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0105619%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0105619/img"
+    },
+    {
+      "id": "tt0111800",
+      "type": "movie",
+      "name": "Wing Chun",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0111800%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0111800/img"
+    },
+    {
+      "id": "tt1183252",
+      "type": "movie",
+      "name": "Chocolate",
+      "releaseInfo": "2008",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt1183252%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt1183252/img"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "tt0080179",
+      "type": "movie",
+      "name": "Drunken Master",
+      "releaseInfo": "1978",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080179%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080179/img"
+    },
+    {
+      "id": "tt0079609",
+      "type": "movie",
+      "name": "Dance of the Drunk Mantis",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0079609%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0079609/img"
+    },
+    {
+      "id": "tt0080148",
+      "type": "movie",
+      "name": "World of the Drunken Master",
+      "releaseInfo": "1979",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0080148%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0080148/img"
+    },
+    {
+      "id": "tt0088423",
+      "type": "movie",
+      "name": "Drunken Tai Chi",
+      "releaseInfo": "1984",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0088423%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0088423/img"
+    },
+    {
+      "id": "tt0111512",
+      "type": "movie",
+      "name": "Drunken Master II",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0111512%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0111512/img"
+    },
+    {
+      "id": "tt0109678",
+      "type": "movie",
+      "name": "Drunken Master III",
+      "releaseInfo": "1994",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt0109678%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt0109678/img"
+    },
+    {
+      "id": "tt1425257",
+      "type": "movie",
+      "name": "True Legend",
+      "releaseInfo": "2010",
+      "poster": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fposter%2Fmedium%2Ftt1425257%2Fimg&w=500&h=750&fit=contain&we&cbg=e2e3de&output=jpg&q=92",
+      "background": "https://images.metahub.space/background/medium/tt1425257/img"
+    }
+  ]
+}
